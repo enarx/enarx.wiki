@@ -51,13 +51,13 @@ In order to keep the TCB small, especially the exclusion of a full network stack
 
 ### Syscall Categories and their Layers
 
-1. Memory Allocation: Memory allocation syscalls should be servied by the μKernel from pre-allocated pools of huge pages. Allocation of huge pages should be passed through to the host layers.
+* Memory Allocation: Memory allocation syscalls should be servied by the μKernel from pre-allocated pools of huge pages. Allocation of huge pages should be passed through to the host layers.
 
-2. Networking: All networking syscalls should be passed to the host layers. This ensures that the network stack lives outside the TCB.
+* Networking: All networking syscalls should be passed to the host layers. This ensures that the network stack lives outside the TCB.
 
-3. Filesystem: The guest μKernel should implement a filesystem on top of block encryption and authentication. Block IO should be passed to the host layers.
+* Filesystem: The guest μKernel should implement a filesystem on top of block encryption and authentication. Block IO should be passed to the host layers. It may even be possible to implement this functionality directly in userspace to reduce the number of context switches. Block authentication, block encryption and the filesystem should be implemented as reusable crates for use in other (non-VM-based keep) contexts.
 
-4. Threading: Techniques like NUMA are extremely hard to implement. Therefore, the μKernel should pass this to the host layers as possible. One particular strategy to accomplish this is to perform vCPU hotplug. When a new thread is created in the guest userspace, a new vCPU is created by the VMM. Therefore there is always a 1:1 mapping between userspace threads and vCPUs. The guest μKernel can pool pre-allocated vCPUs to increase performance.
+* Threading: Techniques like NUMA are extremely hard to implement. Therefore, the μKernel should pass this to the host layers as possible. One particular strategy to accomplish this is to perform vCPU hotplug. When a new thread is created in the guest userspace, a new vCPU is created by the VMM. Therefore there is always a 1:1 mapping between userspace threads and vCPUs. The guest μKernel can pool pre-allocated vCPUs to increase performance.
 
 ### The VMM / μKernel Interface
 
