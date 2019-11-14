@@ -8,8 +8,8 @@ Enarx needs to support Keeps that are built on encrypted virtual machine technol
 
 A traditional virtualization stack (such as Qemu + Linux) is typically composed of four components:
 
-1. The Virtual Machine Manager (i.e. Qemu)
-2. The VM BIOS / Firmware (i.e. OVMF)
+1. The Virtual Machine Manager (e.g. Qemu)
+2. The VM BIOS / Firmware (e.g. OVMF)
 3. The Guest Bootloader
 4. The Guest Kernel
 
@@ -20,11 +20,11 @@ This setup involves multiple interfaces that have varying degrees of stabilizati
 2. The BIOS => Bootloader Interface
 3. The BIOS => Kernel Interface
 
-Because of the Enarx goal to reduce the trusted computing base, these interfaces offer substantial complexity that is not desirable. Further, since the Host is not trusted, introducing the Host to the trust chain via a Host-provided BIOS is not workable. Even still, because of the complexity of the various interfaces involved between the VMM and the guest kernel, there is a complexity problem that makes security issues difficult to debug.
+Because of the Enarx goal to reduce the trusted computing base and associated attack surfaces, these interfaces offer substantial complexity that is not desirable. Further, since the Host is not trusted, introducing the Host to the trust chain via a Host-provided BIOS is not workable. Even still, because of the complexity of the various interfaces involved between the VMM and the guest kernel, there is a complexity problem that makes security issues difficult to debug.
 
 ## The Plan
 
-In order to remove these problems, Enarx plans to produce three components:
+In order to remove these problems, Enarx plans to produce three components when running in a VM-based TEE:
 1. The Enarx VMM
 2. The Enarx μKernel
 3. The Enarx Userspace WASM / WASI Runtime
@@ -35,27 +35,27 @@ These three components will be tightly coupled and shipped as an integrated syst
 
 [[images/syscall_proxy.svg|Enarx Syscall Proxy]]
 
-In order to keep the TCB small, especially the exclusion of a full network stack, we intend to proxy syscalls to the host. This allows us to use as many of the host resources as possible while maintaining a small Keep size. The above chart shows a full trace of a single syscall across the various components. This works as follows:
+In order to keep the TCB small, especially the exclusion of a full network stack, we intend to proxy syscalls to the host. This allows us to use as many of the host resources as possible while maintaining a small Keep size. It also allows for performance optimizations as Enarx gets more mature.  The above chart shows a full trace of a single syscall across the various components. This works as follows:
 
-1. An Enarx application, compiled to WebAssembly makes a WASI call. For example: `read()`. This causes a transition from the JIT-compiled code into our guest userspace Rust code. This does not entail a full context switch and should be fast.
+1. An Enarx application, compiled to WebAssembly, makes a WASI call, for example: `read()`. This causes a transition from the JIT-compiled code into our guest userspace Rust code. This does not entail a full context switch and should be fast.
 
-2. The hand-crafted Rust code should translate the WASI call into a Linux `read()` syscall. From here we leave Ring 3 (on `x86`; other architectures have similar structures) and jump into the μKernel, performing a context switch. At this point, some syscalls will be handled internally by the μKernel. For example, memory allocation where the virtual machine has sufficiently allocated pages to handle the request immediately.
+2. The hand-crafted Rust code should translate the WASI call into a Linux `read()` syscall. From here we leave Ring 3 (on `x86`; other architectures have similar structures) and jump into the μKernel, performing a context switch. At this point, some syscalls will be handled internally by the μKernel, for example, memory allocation where the virtual machine has sufficiently allocated pages to handle the request immediately.
 
-3. All syscalls which cannot be handled internally by the μKernel must be passed to the host. So the guest μKernel passes the syscall request to the host (Linux) kernel. As an optimization, some syscalls may be handled by the host (Linux) kernel directly. For example, `read()` of a socket can be handled immediately by the host kernel, avoiding future context switches. This requires the (future) development of a Linux kernel module to handle these request directly in the host kernel. Since this is an optimization step, we can wait until the interfaces have settled before pursuing this.
+3. All syscalls which cannot be handled internally by the μKernel must be passed to the host, so the guest μKernel passes the syscall request to the host (Linux) kernel. As an optimization, some syscalls may be handled by the host (Linux) kernel directly. For example, `read()` of a socket can be handled immediately by the host kernel, avoiding future context switches. This requires the (future) development of a Linux kernel module to handle these request directly in the host kernel. Since this is an optimization step, we can wait until the interfaces have settled before pursuing this.
 
-4. All syscalls which cannot be handled internally by the host kernel must cause a `vmexit` in the host VMM. For example, a request for additional pages to be mapped into the guest must be passed to the VMM since it manages the allocated pages. Like previous layers, any syscalls which can be handled directly in the VMM (for example allocation from a pre-allocated memory pool) should be handled immediately to avoid future context switches.
+4. All syscalls which cannot be handled internally by the host kernel must cause a `vmexit` in the host VMM. For example, a request for additional pages to be mapped into the guest must be passed to the VMM since that is the component which manages the allocated pages. Life previous layers, any syscalls which can be handled directly in the VMM (for example allocation from a pre-allocated memory pool) should be handled immediately to avoid future context switches.
 
-5. In some cases, the VMM will have to re-enter the host kernel in order to fulfill the request. This is the slowest performance path and should be avoided wherever possible.
+5. In some cases, the VMM will have to re-enter the host kernel in order to fulfil the request. This is the slowest performance path and should be avoided wherever possible.
 
 ### Syscall Categories and their Layers
 
-* Memory Allocation: Memory allocation syscalls should be servied by the μKernel from pre-allocated pools of huge pages. Allocation of huge pages should be passed through to the host layers.
+* Memory Allocation: Memory allocation syscalls should be served by the μKernel from pre-allocated pools of huge pages. Allocation of huge pages should be passed through to the host layers.
 
 * Networking: All networking syscalls should be passed to the host layers. This ensures that the network stack lives outside the TCB.
 
 * Filesystem: The guest μKernel should implement a filesystem on top of block encryption and authentication. Block IO should be passed to the host layers. It may even be possible to implement this functionality directly in userspace to reduce the number of context switches. Block authentication, block encryption and the filesystem should be implemented as reusable crates for use in other (non-VM-based keep) contexts.
 
-* Threading: Techniques like NUMA are extremely hard to implement. Therefore, the μKernel should pass this to the host layers as possible. One particular strategy to accomplish this is to perform vCPU hotplug. When a new thread is created in the guest userspace, a new vCPU is created by the VMM. Therefore there is always a 1:1 mapping between userspace threads and vCPUs. The guest μKernel can pool pre-allocated vCPUs to increase performance.
+* Threading: Techniques like NUMA are extremely hard to implement. Therefore, the μKernel should pass this to the host layers where possible. One particular strategy to accomplish this is to perform vCPU hotplug. When a new thread is created in the guest userspace, a new vCPU is created by the VMM. Therefore there is always a 1:1 mapping between userspace threads and vCPUs. The guest μKernel can pool pre-allocated vCPUs to increase performance.
 
 ### The VMM / μKernel Interface
 
@@ -67,11 +67,11 @@ This interface represents a series of optimizations in the previous interface. F
 
 ### The μKernel / Userspace Interface
 
-Although this interface will not be exposed directly to applications, we plan to have the μKernel implement a subset of the Linux Syscall ABI. The userspace runtime will be a static Linux ELF binary. This makes debugging of the two components significantly easier. It also allows the VMM / μKernel pair to be reused in contexts outside Enarx. The subset of the Linux Syscall ABI will be configurable at compile time, and only the syscalls necessary to execute Enarx will be included in the Enarx build of the μKernel binary. This ensures that the Keep only exposes the smallest possible attack surface to the Host.
+Although this interface will not be exposed directly to applications, we plan to have the μKernel implement a subset of the Linux Syscall ABI. The userspace runtime will be a static Linux ELF binary. This makes debugging of the two components significantly easier. It also allows the VMM / μKernel pair to be reused in contexts outside Enarx. The subset of the Linux Syscall ABI will be configurable at compile time, and only the syscalls necessary to execute Enarx will be included in the Enarx build of the μKernel binary. This ensures that the Keep only exposes the smallest possible attack surface to the Host, while giving opportunities for different syscall sets, or syscall masks, ("application profiles") to be created and managed for other use cases.
 
 # Frequently Asked Questions
 ### Why not implement the μKernel as a unikernel?
-While this isn't off the table completely for future iterations (perhaps to drive performance forward), there are a lot of drawbacks to this. For example, if we use the Linux Syscall ABI we can use standard Linux static ELF binaries. This is pretty great for being able to reproduce issues outside of the minimal VM context. There are also cases where some registers on some architectures which behave differently depending on which privilege level you are at. If, for example, the JIT were to attempt to spill onto these registers we could end up with very hard to debug problems.
+While this isn't off the table completely for future iterations (perhaps for further improvements to performance), there are a lot of drawbacks to this. For example, if we use the Linux Syscall ABI we can use standard Linux static ELF binaries. This is pretty great for being able to reproduce issues outside of the minimal VM context. There are also cases where some registers on some architectures which behave differently depending on which privilege level you are at. If, for example, the JIT were to attempt to spill onto these registers we could end up with very hard to debug problems.
 
 ### How does attestation work?
 
