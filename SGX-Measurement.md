@@ -1,3 +1,5 @@
+At each measurement, a SHA256 hash is taken of `SECS.MRENCLAVE:TMPUPDATEFIELD` and the enclave's `MRENCLAVE` update counter is increased. The tables below describe the contents of the `TMPUPDATEFIELD` for each of these instructions.
+
 ### ECREATE
 
 | Bytes | Value                     | Comment   |
@@ -8,12 +10,9 @@
 | 44    | 0                         | Reserved  |
 
 ### EADD
-The below table describes the contents of `TMPUPDATEFIELD`.
 
 | Bytes | Value                     | Comment                         |
 |-------|---------------------------|---------------------------------|
 | 8     | 0x0000000044444145        | "EADD"                          |
 | 8     | TMP_ENCLAVEOFFSET         | Page addr - enclave base addr   |
 | 48    | SCRATCH_SECINFO[375:0]    | Copied from source page SECINFO |
-
-A SHA256 hash is taken of `SECS.MRENCLAVE:TMPUPDATEFIELD`. The enclave's MRENCLAVE update counter is increased.
