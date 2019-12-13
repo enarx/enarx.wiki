@@ -16,4 +16,4 @@ The below table describes the contents of `TMPUPDATEFIELD`.
 | 8     | TMP_ENCLAVEOFFSET         | Page addr - enclave base addr   |
 | 48    | SCRATCH_SECINFO[375:0]    | Copied from source page SECINFO |
 
-A SHA256 hash is taken of the current `SECS.MRENCLAVE:TMPUPDATEFIELD`. The enclave's MRENCLAVE update counter is increased.
+A SHA256 hash is taken of `SECS.MRENCLAVE:TMPUPDATEFIELD`. The enclave's MRENCLAVE update counter is increased.
