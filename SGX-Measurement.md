@@ -11,15 +11,16 @@ At each measurement, a SHA256 hash is taken of `SECS.MRENCLAVE:TMPUPDATEFIELD` a
 
 ### EADD
 
-| Bytes | Value                     | Comment                                                       |
-|-------|---------------------------|---------------------------------------------------------------|
-| 8     | 0x0000000044444145        | "EADD"                                                        |
-| 8     | TMP_ENCLAVEOFFSET         | Page addr - enclave base addr                                 |
-| 48    | SCRATCH_SECINFO[375:0]    | Copied from source page SECINFO (note: this is only 47 bytes) |
+| Bytes | Value                     | Comment                                                   |
+|-------|---------------------------|-----------------------------------------------------------|
+| 8     | 0x0000000044444145        | "EADD"                                                    |
+| 8     | OFFSET                    | Page addr - enclave base addr                             |
+| 48    | SECINFO[375:0]            | First 48 bytes. NOTE: SECINFO is modified before hashing. |
 
 ### EEXTEND
 | Bytes | Value                     | Comment                       |
 |-------|---------------------------|-------------------------------|
 | 8     | 0x00444E4554584545        | "EEXTEND"                     |
-| 8     | TMP_ENCLAVEOFFSET         | Page addr - enclave base addr |
+| 8     | OFFSET                    | Page addr - enclave base addr |
 | 48    | 0                         | Reserved                      |
+| 256   | Memory Contents           |                               |
