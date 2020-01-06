@@ -6,6 +6,7 @@
 - [FAQ](https://github.com/enarx/enarx/wiki/Enarx-FAQ)
 - [The problem Enarx is trying to solve, in one picture](https://github.com/enarx/enarx/wiki/The-problem-Enarx-is-trying-to-solve,-in-one-picture)
 - [Design principles](https://github.com/enarx/enarx/wiki/Design-principles)
+- [Threat Model](https://github.com/enarx/enarx/wiki/Threat-Model)
 - [Enarx trust architecture](https://github.com/enarx/enarx/wiki/Trust-architecture)
 - [Enarx In-Depth Presentation Slides](https://github.com/enarx/enarx/wiki/In-depth-Project-Presentation-(slides))
 
