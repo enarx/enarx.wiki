@@ -16,42 +16,42 @@ In this discussion, the party doing the trusting (the "trustor") is the tenant, 
 
 ### CPU
 #### Status
-- Trusted 
+- Trusted :green_heart: 
 #### Description
 In order to do any standard computation, the CPU must be trusted to perform operations.  In the Enarx trust model, the validity of the CPU and firmware are both checked cryptographically at runtime, as they provide the hardware root of the trust for the entire architecture.  If either is found not to be valid, then the provisioning components of the Enarx system will not schedule an application to run on the host.
 
 ### Kernel
 #### Status
-- Untrusted
+- Untrusted :red_circle:
 #### Description
 The kernel is that which is provided by the host on which the Enarx Keep is to be created.  It is under the control of the host's owner/operator, and is therefore untrusted by the client.
 
 ### VMM (Virtual Memory Manager)
 #### Status
-- Untrusted
+- Untrusted :red_circle:
 #### Description
 The VMM is provided by Enarx, and provides memory management for processes within the Enarx Keep, but is untrusted: specifically, it has access only to encrypted memory pages.
 
 ### Microkernel (μkernel)
 #### Status
-- Trusted
+- Trusted :green_heart:
 #### Description
 The microkernel is provided by Enarx, and is trusted to perform standard kernel operations.  
 
 ### WASM (WebAssembly runtime)
 #### Status
-- Trusted
+- Trusted :green_heart:
 #### Description
 The [WASM](https://webassembly.org/) runtime is provided by Enarx, and is trusted to provide the runtime for the application within the Enarx Keep, and includes silicon architecture specific JIT (Just In Time) compilation for performance optimisation.
 
 ### WASI (WebAssembly System Interface) 
 #### Status
-- Trusted
+- Trusted :green_heart:
 #### Description
 The [WASI](https://wasi.dev/) layer is provided by Enarx, and is an interface for WebAssembly applications running on server-type systems (rather than in browsers, for instance).  It is focused on security and portability, and is trusted.
 
 ### Application
 #### Status
-- Trusted
+- Trusted :green_heart:
 #### Description
 The application layer is the workload provided by the client to run within the Enarx Keep.  It is not provided by Enarx, but is considered trusted by the client as it was provided by them.
