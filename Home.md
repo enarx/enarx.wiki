@@ -6,14 +6,17 @@ Enarx is an application deployment system enabling applications to run within Tr
 * [FAQ](https://github.com/enarx/enarx/wiki/Enarx-FAQ) | [Introduction](https://github.com/enarx/enarx/wiki/Enarx-Introduction)
 
 ***
-**Chat** [![Gitter](https://badges.gitter.im/enarx/community.svg)](https://gitter.im/enarx/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
+**Chat**
+
+Gitter chat [![Gitter](https://badges.gitter.im/enarx/community.svg)](https://gitter.im/enarx/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 
 IRC: #enarx on [freenode](https://freenode.net/)
 
 **Meetings**
+
 We have daily stand-up meetings at 09:30-10:00 EST (typically 14:30-15:00 GMT, 15:30-16:00 CET), using Bluejeans: [https://bluejeans.com/384678066](https://bluejeans.com/384678066).
 
-Everybody is welcome, please join! :slightly_smiling_face: ([More information about the meetings](https://github.com/enarx/enarx/wiki/How-to-contribute)
+Everybody is welcome, please join! :slightly_smiling_face: ([More information about the meetings](https://github.com/enarx/enarx/wiki/How-to-contribute))
 
 ***
 * Architectural
