@@ -13,7 +13,12 @@ IRC (currently experimentally bridged to Gitter, via a [matrix room](https://mat
 ## Meetings
 We have daily stand-up meetings at 09:30-10:00 EST (typically 14:30-15:00 GMT, 15:30-16:00 CET), using Bluejeans: [https://bluejeans.com/384678066](https://bluejeans.com/384678066).
 
-Issues grooming happens on Wednesdays.
+The following daily meetings aim to concentrate on different specific aspects:
+- Monday: infrastructure
+- Tuesday: SEV / kernel
+- Wednesday: general meeting
+- Thursday: Web Assembly
+- Friday: SGX
 
 Everybody is welcome, please join! :slightly_smiling_face: 
 
