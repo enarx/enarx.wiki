@@ -10,6 +10,8 @@ Enarx provides four layers in the run-time stack.  Working from the lowest up, t
 
 All of these are cryptographically measured and checked at runtime before each deployment.  They are not the only layers in the stack, however.  Others include the CPU (in which layer we also include CPU firmware), the host kernel and the application itself.  See below for a little more detail about the trust architecture.
 
+Note: Enarx does not use a TPM as part of its trust architecture.  See [Is Enarx a host attestation project?](https://github.com/enarx/enarx/wiki/Enarx-FAQ#is-enarx-a-host-attestation-project) and [Does Enarx use/need a TPM?](https://github.com/enarx/enarx/wiki/Enarx-FAQ#does-enarx-useneed-a-tpm) on the Wiki [FAQ page](https://github.com/enarx/enarx/wiki/Enarx-FAQ) for more details.
+
 In this discussion, the party doing the trusting (the "trustor") is the tenant, or client: the entity wishing to execute a workload, referred to in this architecture as the "application".  A fundamental principle of the Enarx project is that the client does *not* trust the host, its owner or operator.  Although the host's owner (or the host's operator) may have trust requirements, these are not addressed in this discussion.
 
 ### CPU
