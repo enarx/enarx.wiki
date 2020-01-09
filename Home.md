@@ -9,9 +9,10 @@ Enarx is an application deployment system enabling applications to run within Tr
 Gitter chat: [![Gitter](https://badges.gitter.im/enarx/community.svg)](https://gitter.im/enarx/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 
 IRC: #enarx on [freenode](https://freenode.net/)
+*Meetngs*
+We have daily stand-up meetings at 09:30-10:00 EST (typically 14:30-15:00 GMT, 15:30-16:00 CET), using Bluejeans: [https://bluejeans.com/384678066](https://bluejeans.com/384678066).
 
-We have daily stand-up meetings at 0930-1000 EST (typically 1430-1500 GMT, 1530-1600 CET), using Bluejeans: [https://bluejeans.com/384678066](https://bluejeans.com/384678066). Issues grooming happens on Wednesdays. Everybody is welcome.
-NOTE: there will be no meetings between 23 December 2019 and 3 January 2020. Meetings will resume on 6 January 2020.
+Everybody is welcome, please join! :slightly_smiling_face: ([More information about the meetings](https://github.com/enarx/enarx/wiki/How-to-contribute)
 
 ***
 * Architectural
