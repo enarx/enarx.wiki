@@ -16,9 +16,10 @@
 - [Enarx process flow](https://github.com/enarx/enarx/wiki/Enarx-process-flow)
 - [Enarx Syscall Proxy](https://github.com/enarx/enarx/wiki/Enarx-Syscall-Proxy)
 - [Trusted Execution Environments (TEEs)](https://github.com/enarx/enarx/wiki/TEEs-(Trusted-Execution-Environments))
-  - [SEV](https://github.com/enarx/enarx/wiki/SEV-architectural)
-  - [SGX](https://github.com/enarx/enarx/wiki/SGX-architectural)
-  - [SGX Measurement](https://github.com/enarx/enarx/wiki/SGX-Measurement)
+  - [AMD SEV](https://github.com/enarx/enarx/wiki/SEV-architectural)
+    [AMD SNP](https://github.com/enarx/enarx/wiki/AMD-SNPl)
+  - [Intel SGX](https://github.com/enarx/enarx/wiki/SGX-architectural)
+    [Intel SGX Measurement](https://github.com/enarx/enarx/wiki/SGX-Measurement)
 
 #### Use cases
 - [Use cases](https://github.com/enarx/enarx/wiki/Use-cases)
