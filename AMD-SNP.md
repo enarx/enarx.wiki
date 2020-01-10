@@ -1,4 +1,4 @@
-AMD SNP, or Secure Nested Pages, a newly announced extension of SEV
+AMD SNP, or Secure Nested Pages, a newly announced extension of SEV.  
 It was announced on 1 November 2019 at Linux Security Summit Europe.
 
 The presentation talk is visible on Youtube:  
