@@ -29,6 +29,7 @@ All our work now takes place in the main [enarx/enarx](https://github.com/enarx/
 
 We also have a few other boards to track non-technical work:
 * [Conferences](https://github.com/enarx/enarx/projects/1)
+* Questions (coming soon)
 
 ## Code
 
