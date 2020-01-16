@@ -1,7 +1,7 @@
 # Contributing to the Enarx project
 The Enarx project welcomes contributions!
 
-You will find some information here that aims to make it easier for newcomers to contribute.
+We've compiled everything you'll need to get involved with the project here.
 
 ## Communicating
 All project discussion takes place on **Gitter**. Feel free to drop in and say hi! You'll find us here: [![Gitter](https://badges.gitter.im/enarx/community.svg)](https://gitter.im/enarx/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
@@ -21,7 +21,7 @@ Otherwise, our usual routine is to have a quick round-the-horn discussion of the
 - Friday: SGX
 
 ## Issues and Bugs
-All our work now takes place in the main [enarx/enarx](https://github.com/enarx/enarx) repo. We track different areas of focus via issues and PRs organizd into repository projects:
+All our work now takes place in the main [enarx/enarx](https://github.com/enarx/enarx) repo. We track different areas of focus via issues and PRs organized into repository projects:
 * [SGX](https://github.com/enarx/enarx/projects/3)
 * [SEV](https://github.com/enarx/enarx/projects/4)
 * [WebAssembly](https://github.com/enarx/enarx/projects/8)
