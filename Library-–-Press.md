@@ -7,6 +7,7 @@ This page contains material that might help you get a deeper understanding of wh
 - [Announcing Enarx for running sensitive workloads](https://opensource.com/article/19/5/enarx-security), by Mike Bursell, a slightly modified version of the above article for opensource.com
 - [Trust No One, Run Everywhere – Introducing Enarx), by Mike Bursell (article 1 in our planned series of 4 articles explaining why everyone needs Enarx](https://next.redhat.com/2019/08/16/trust-no-one-run-everywhere-introducing-enarx/)
 - [Current Trusted Execution Environments Landscape), by Lily Sturmann and Axel Simon (article 2 in the series](https://next.redhat.com/2019/12/02/current-trusted-execution-environment-landscape/)
+- [What's HTTPS for secure computing?](https://opensource.com/article/20/1/confidential-computing), by Mike Bursell
 
 
 ## Presentations

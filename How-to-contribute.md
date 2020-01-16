@@ -1,30 +1,34 @@
 # Contributing to the Enarx project
 The Enarx project welcomes contributions!
 
-You will find some information here that aims to make it easier for newcomers to contribute.
+We've compiled everything you'll need to get involved with the project here.
 
 ## Communicating
-We are moving to **Gitter** for general conversations to allow for different rooms and fully logged conversations. 
-
-You'll find us here: [![Gitter](https://badges.gitter.im/enarx/community.svg)](https://gitter.im/enarx/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
+All project discussion takes place on **Gitter**. Feel free to drop in and say hi! You'll find us here: [![Gitter](https://badges.gitter.im/enarx/community.svg)](https://gitter.im/enarx/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 
 IRC (currently experimentally bridged to Gitter, via a [matrix room](https://matrix.to/#/!vFlmPpXiSVPXcOgLvz:matrix.org?via=matrix.org)): #enarx on [freenode](https://freenode.net/)
 
 ## Meetings
-We have daily stand-up meetings at 09:30-10:00 EST (typically 14:30-15:00 GMT, 15:30-16:00 CET), using Bluejeans: [https://bluejeans.com/384678066](https://bluejeans.com/384678066).
+We have daily stand-up meetings every weekday at 09:30-10:00 EST (typically 14:30-15:00 GMT, 15:30-16:00 CET), using Bluejeans: [here's the call link](https://bluejeans.com/384678066).
 
-The following daily meetings aim to concentrate on different specific aspects:
-- Monday: infrastructure
-- Tuesday: SEV / kernel
-- Wednesday: general meeting
-- Thursday: Web Assembly
+Like everything else Enarx, these meetings are fully public, and you are more than welcome to join us. If you're a new attendee, please introduce yourself! We promise we won't bite. :slightly_smiling_face: We'll also be happy to answer any questions you may have or engage in any discussions you want to bring up about the project.
+
+Otherwise, our usual routine is to have a quick round-the-horn discussion of the team's daily activities, followed by project board review. We discuss a different board each day of the week:
+- Monday: Infrastructure
+- Tuesday: SEV/kernel
+- Wednesday: Triage, conferences, and questions
+- Thursday: WebAssembly
 - Friday: SGX
 
-Everybody is welcome, please join! :slightly_smiling_face: 
+## Issues and Bugs
+All our work now takes place in the main [enarx/enarx](https://github.com/enarx/enarx) repo. We track different areas of focus via issues and PRs organized into repository projects:
+* [SGX](https://github.com/enarx/enarx/projects/3)
+* [SEV](https://github.com/enarx/enarx/projects/4)
+* [WebAssembly](https://github.com/enarx/enarx/projects/8)
+* [Infrastructure](https://github.com/enarx/enarx/projects/6)
 
-## Issues and bugs
-* View our project-level [kanban board](https://github.com/orgs/enarx/projects/1)
-* Or individual [projects](https://github.com/enarx) via their own issue databases
+We also have a few other boards to track non-technical work:
+* [Conferences](https://github.com/enarx/enarx/projects/1)
 
 ## Code
 
