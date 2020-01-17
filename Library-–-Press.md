@@ -19,6 +19,8 @@ This page contains material that might help you get a deeper understanding of wh
 # Press
 
 Enarx in the press, press releases, etc.
+## Confidential Computing
+- [Confidential computing promises secure cloud apps](https://searchcloudcomputing.techtarget.com/tip/Confidential-computing-promises-secure-cloud-apps), discusses various approaches for confidential computing and discusses Enarx (Tech Target – George Lawton)
 
 ## CCC Official launch announcement, October 2019
 
