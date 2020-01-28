@@ -83,7 +83,7 @@ Then add it to your Github profile.
 * Add an "upstream" remote to your local git repo:
   * `git remote add upstream https://github.com/enarx/<enarx_repo.git>`
 * To check the remote repositories: `git remote -v`
-* Enable the Enarx test suite:
+* Enable the Enarx test suite -- this will run all our CI tests locally before push:
   * `git config core.hooksPath hooks`
 
 ### Working on the code
