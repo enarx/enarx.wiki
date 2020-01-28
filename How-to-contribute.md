@@ -31,6 +31,9 @@ We also have a few other boards to track non-technical work:
 * [Conferences](https://github.com/enarx/enarx/projects/1)
 * Questions (coming soon)
 
+Note: we used to use a organisation-level board for the whole project but have since deprecated it in favour of the specific boards mentioned above. The deprecated board is now marked as such, please don't select it when contributing issues or Pull Requests. It will be removed in the near future (and this note with it :wink:).
+
+
 ### Issue labels
 To keep our work organise, we make heavy use of labels. These allow us to quickly see all issues relating to conferences, infrastucture or Web Assembly, for instance.
 Here are the labels we use:
