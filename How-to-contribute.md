@@ -1,7 +1,7 @@
 # Contributing to the Enarx project
 The Enarx project welcomes contributions!
 
-We've compiled everything you'll need to get involved with the project here.
+We've tried to compile everything you'll need to get involved with the project here, but if anything is unclear, please come talk to us directly.
 
 ## Communicating
 All project discussion takes place on **Gitter**. Feel free to drop in and say hi! You'll find us here: [![Gitter](https://badges.gitter.im/enarx/community.svg)](https://gitter.im/enarx/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
@@ -30,6 +30,28 @@ All our work now takes place in the main [enarx/enarx](https://github.com/enarx/
 We also have a few other boards to track non-technical work:
 * [Conferences](https://github.com/enarx/enarx/projects/1)
 * Questions (coming soon)
+
+### Issue labels
+To keep our work organise, we make heavy use of labels. These allow us to quickly see all issues relating to conferences, infrastucture or Web Assembly, for instance.
+Here are the labels we use:
+
+- [documentation](https://github.com/enarx/enarx/labels/documentation): Improvements or additions to documentation
+- [bug](https://github.com/enarx/enarx/labels/bug): Something isn't working
+- [conferences](https://github.com/enarx/enarx/labels/conferences): Opportunities to talk about Enarx
+- [duplicate](https://github.com/enarx/enarx/labels/duplicate): This issue or pull request already exists
+- [enhancement](https://github.com/enarx/enarx/labels/enhancement): New feature or request
+- [expert help needed](https://github.com/enarx/enarx/labels/expert%20help%20needed):This needs special attention from an area specialist.
+- [good first issue](https://github.com/enarx/enarx/labels/good%20first%20issue): Good for newcomers
+- [help wanted](https://github.com/enarx/enarx/labels/help%20wanted): Extra attention is needed
+- [infrastructure](https://github.com/enarx/enarx/labels/infrastructure): Improvements or additions to project infrastructure
+- [invalid](https://github.com/enarx/enarx/labels/invalid): This doesn't seem right
+- [question](https://github.com/enarx/enarx/labels/question): Further information is requested
+- [technology/sev](https://github.com/enarx/enarx/labels/technology%2Fsev): All [SEV](https://github.com/enarx/enarx/wiki/SEV-architectural) related issues
+- [technology/sgx](https://github.com/enarx/enarx/labels/technology%2Fsgx): All [SGX](https://github.com/enarx/enarx/wiki/SGX-architectural) related issues
+- [technology/wasm](https://github.com/enarx/enarx/labels/technology%20wasm): All WASM related issues
+- [wontfix](https://github.com/enarx/enarx/labels/wontfix): Issuses that will not be worked on
+
+You can click on a label name to see the issues that have been tagged with it.
 
 ## Code
 
