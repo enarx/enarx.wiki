@@ -35,7 +35,7 @@ Note: we used to use a organisation-level board for the whole project but have s
 
 
 ### Issue labels
-To keep our work organise, we make heavy use of labels. These allow us to quickly see all issues relating to conferences, infrastucture or Web Assembly, for instance.
+To keep our work organise, we make heavy use of labels. These allow us to quickly see all issues relating to conferences, infrastructure or WebAssembly, for instance.
 Here are the labels we use:
 
 - [documentation](https://github.com/enarx/enarx/labels/documentation): Improvements or additions to documentation
@@ -83,6 +83,8 @@ Then add it to your Github profile.
 * Add an "upstream" remote to your local git repo:
   * `git remote add upstream https://github.com/enarx/<enarx_repo.git>`
 * To check the remote repositories: `git remote -v`
+* Enable the Enarx test suite:
+  * `git config core.hooksPath hooks`
 
 ### Working on the code
 * Create a branch for your work:
