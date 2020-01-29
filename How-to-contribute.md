@@ -63,10 +63,37 @@ To contribute to the Enarx repos, you should follow a few recommendations.
 ### Coding style
 We adhere to upstream Rust coding style guidelines. For more information about the Enarx coding style, plese refer to our [documentation on this subject](https://github.com/enarx/enarx/wiki/Coding-style).
 
-### Environment set up
-You will also need to set up your environment if you haven't already done so.
+### Enarx Development Environment set up
+These instructions are still a bit minimal, we will make them more complete in the near future.
 
-Here are a few pointers to help you set up your git environment.
+#### Fedora
+
+`musl` is not in the standard repos, so you need to get it from a copr such as
+ https://copr.fedorainfracloud.org/coprs/taocris/musl/
+
+To do so:
+```bash
+# dnf copr enable taocris/musl
+# dnf install musl-devel musl-libc-static musl-gcc musl-clang 
+```
+
+#### Debian, Ubuntu
+
+Additional packages:
+* libssl-dev
+* musl-dev
+* musl-tools
+
+#### Rust
+
+```bash
+$ rustup target add x86_64-unknown-linux-musl
+```
+
+### Git environment set up
+You will also need to set up your git environment if you haven't already done so.
+
+Here are a few pointers to help you set it up.
 
 #### On the Github side
 * Ensure you have an SSH key set up. If you do not, you can generate one with the following command:
