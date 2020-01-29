@@ -49,6 +49,7 @@ Here are the labels we use:
 - [infrastructure](https://github.com/enarx/enarx/labels/infrastructure): Improvements or additions to project infrastructure
 - [invalid](https://github.com/enarx/enarx/labels/invalid): This doesn't seem right
 - [question](https://github.com/enarx/enarx/labels/question): Further information is requested
+- [tech debt](https://github.com/enarx/enarx/labels/tech-debt): Issues that we recognize create technical debt which will need to be addressed later on. Helps to make this obvious and start planning for it.
 - [technology/sev](https://github.com/enarx/enarx/labels/technology%2Fsev): All [SEV](https://github.com/enarx/enarx/wiki/SEV-architectural) related issues
 - [technology/sgx](https://github.com/enarx/enarx/labels/technology%2Fsgx): All [SGX](https://github.com/enarx/enarx/wiki/SGX-architectural) related issues
 - [technology/wasm](https://github.com/enarx/enarx/labels/technology%20wasm): All WASM related issues
