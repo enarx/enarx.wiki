@@ -67,7 +67,7 @@ We adhere to upstream Rust coding style guidelines. For more information about t
 ### Enarx Development Environment set up
 These instructions are still a bit minimal, we will make them more complete in the near future.
 
-#### Fedora
+#### Fedora, Red Hat Enterprise Linux (RHEL)
 
 `musl` is not in the standard repos, so you need to get it from a copr such as
  https://copr.fedorainfracloud.org/coprs/taocris/musl/
@@ -76,6 +76,12 @@ To do so:
 ```bash
 # dnf copr enable taocris/musl
 # dnf install musl-devel musl-libc-static musl-gcc musl-clang 
+```
+
+In addition to `musl`, the `openssl-devel` package is also required:
+
+```bash
+# dnf install openssl-devel
 ```
 
 #### Debian, Ubuntu
@@ -87,9 +93,53 @@ Additional packages:
 
 #### Rust
 
+If Rust is not already installed, please visit [rustup.rs](rustup.rs) and follow the Rust project's
+official quickstart instructions to install it. It's possible that Rust might be packaged
+for your favorite operating system, but `rustup` provides a number of well-supported features
+for managing the Rust toolchain and is a preferred and trusted channel for keeping the toolchain
+updated beyond what might be available in the package repositories.
+
+With the Rust toolchain installed, add the required target platform like so:
+
 ```bash
 $ rustup target add x86_64-unknown-linux-musl
 ```
+
+The Enarx project's continuous integration (CI) pipeline also relies on a few tools within the
+Rust ecosystem. Some examples of their uses would be to encourage a consistent coding style and
+to regularly check dependencies for any known security vulnerabilities. Contributors are highly
+encouraged to install and use these tools while working on Enarx to streamline the contribution process:
+
+##### rustfmt
+
+`rustfmt` may already be installed by `rustup`, however, if it is not, it can be installed like so:
+
+```bash
+$ rustup component add rustfmt
+```
+
+##### cargo audit
+
+`cargo audit` will scan the `Cargo.lock` for crates with any known security vulnerabilities. Cargo
+can install it:
+
+```bash
+$ cargo install cargo-audit
+```
+
+These checks can be automatically ran locally before pushing to a remote branch. To learn how, check out
+[Git environment set up -- On your local machine](#on-your-local-machine).
+
+Alternatively, these checks can be ran manually at any time. Navigate to the top-level of the Enarx
+repository and run:
+
+```bash
+$ ./hooks/pre-push
+```
+
+Or, navigate to the crate(s) of interest within the Enarx repository and run `cargo audit`, `cargo fmt`,
+or `cargo test`.
+
 
 ### Git environment set up
 You will also need to set up your git environment if you haven't already done so.
