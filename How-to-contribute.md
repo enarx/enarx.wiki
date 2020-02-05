@@ -113,7 +113,7 @@ Additional packages:
 
 #### Rust
 
-If Rust is not already installed, please visit [rustup.rs](rustup.rs) and follow the Rust project's
+If Rust is not already installed, please visit [rustup.rs](https://rustup.rs) and follow the Rust project's
 official quickstart instructions to install it. It's possible that Rust might be packaged
 for your favorite operating system, but `rustup` provides a number of well-supported features
 for managing the Rust toolchain and is a preferred and trusted channel for keeping the toolchain
