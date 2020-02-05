@@ -59,7 +59,27 @@ You can click on a label name to see the issues that have been tagged with it.
 
 ## Code
 
-To contribute to the Enarx repos, you should follow a few recommendations.
+Contributing code to the Enarx project follows this overall methodology:
+1. fork the code to your account
+2. make improvements
+3. publish them to your account
+4. submit improvements using a Pull Request (PR)
+   1. make changes as required
+5. repeat
+
+With this general plan in mind, there are a few more recommendations you should follow:
+
+1. make sure that everything you're doing is in Github.
+   It doesn't matter if it's not perfect. Churn is expected, but we need the code there to start with.
+2. ensure that no single issue should take more than 1-2 days to complete.
+   If you have an issue that will take more time, then break it down into separate issues, and link them (under the top issue if required).
+3. only have 1-3 issues assigned to you at any time.
+4. when you complete an issue, submit a PR. Mention that issue in the PR ("closes #123")
+5. review other folks' PRs.
+6. listen to [Mark](https://github.com/mbestavros), who will be hassling you if the above doesn't happen.
+
+We are always willing to discuss ways to improve this set of guidelines, if for any reason you feel they aren't working.
+
 
 ### Coding style
 We adhere to upstream Rust coding style guidelines. For more information about the Enarx coding style, plese refer to our [documentation on this subject](https://github.com/enarx/enarx/wiki/Coding-style).
@@ -150,7 +170,7 @@ Here are a few pointers to help you set it up.
 * Ensure you have an SSH key set up. If you do not, you can generate one with the following command:
   * `ssh-keygen -t ed25519 -C "$(whoami) on $(hostname), generated on $(date -I)"`
 Then add it to your Github profile.
-* Fork the desired repo on github.com to your user, to be able to work on your own version of the code before submitting it. On a given repo, use the "fork" button at the top right.
+* Fork the desired repo on github.com to your user, to be able to work on your own version of the code before submitting it. On any given repo, say [enarx/enarx](https://github.com/enarx/enarx), use the "fork" button at the top right to create a copy of the repo in your Github account.
 
 #### On your local machine
 * If you have not already done so, set your username and email:
