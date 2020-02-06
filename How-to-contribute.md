@@ -147,6 +147,14 @@ can install it:
 $ cargo install cargo-audit
 ```
 
+##### rust-clippy
+
+`clippy` helps check lints. You can install it locally with Cargo:
+
+```bash
+rustup component add clippy
+```
+
 These checks can be automatically ran locally before pushing to a remote branch. To learn how, check out
 [Git environment set up -- On your local machine](#on-your-local-machine).
 
