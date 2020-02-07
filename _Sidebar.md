@@ -20,6 +20,7 @@
     [AMD SNP](https://github.com/enarx/enarx/wiki/AMD-SNP)
   - [Intel SGX](https://github.com/enarx/enarx/wiki/SGX-architectural)  
     [Intel SGX Measurement](https://github.com/enarx/enarx/wiki/SGX-Measurement)
+- [WebAssembly (Wasm)]( https://github.com/enarx/enarx/wiki/WebAssembly-(Wasm))
 
 #### Use cases
 - [Use cases](https://github.com/enarx/enarx/wiki/Use-cases)
