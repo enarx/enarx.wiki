@@ -155,6 +155,15 @@ $ cargo install cargo-audit
 rustup component add clippy
 ```
 
+##### toml
+
+`toml` is used by the Enarx CI to verify certain fields are present in Cargo manifests. It can
+be installed with Cargo:
+
+```bash
+$ cargo install toml-cli
+```
+
 These checks can be automatically ran locally before pushing to a remote branch. To learn how, check out
 [Git environment set up -- On your local machine](#on-your-local-machine).
 
