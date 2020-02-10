@@ -12,6 +12,7 @@ The Enarx project adheres and champions the following Design Principles:
    1. Applications deployed with Enarx can be redeployed on different CPU architectures without recompilation.
    1. The set of trusted CPUs is a deployment-time configuration.
 1. Network stack outside the TCB
+   1. Network stacks are large, complex and buggy, offering opportunities for privilege escalation and compromise.  Enarx aims to provide a small, easily-auditable TCB, and as a result chooses to use Operating-System provided networking, whilst managing encryption/decryption of packets within the Keep.
 1. Security at rest, in transit and in use
    1. Enarx encrypts all data stored or transmitted from within a Keep at rest and in transit by default.
    1. Enarx is designed to enable deployment best practices, including automated, short-running Keeps.
