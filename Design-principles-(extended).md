@@ -32,6 +32,7 @@ The Enarx project adheres and champions the following Design Principles:
    1. Exceptions to this policy need to be clearly justified, limited in scope and publicly documented.
    1. The primary programming language of Enarx is Rust.
 1. No backdoors
+   1. The Enarx project founders and core team take a strong view that backdoors in software, firmware or hardware are never a good idea, and pledge to resist any attempts by any parties (internal or external to the project, commercial, charitable or governmental, from whatever jurisdiction) to insert backdoors into any aspect of Enarx, or to encourage, force or cajole any such backdoors to be inserted.
 
 A shorter version of these principles is available on the [Design Principles](https://github.com/enarx/enarx/wiki/Design-principles) page.
 
