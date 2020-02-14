@@ -152,7 +152,7 @@ $ cargo install cargo-audit
 `clippy` helps check lints. You can install it locally with Cargo:
 
 ```bash
-rustup component add clippy
+$ rustup component add clippy
 ```
 
 ##### toml
