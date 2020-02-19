@@ -14,7 +14,7 @@ IRC: #enarx on [freenode](https://freenode.net/)
 
 **Meetings**
 
-We have daily stand-up meetings at 11:00-11:30 EST (typically 16:00-16:30 GMT, 17:00-17:30 CET), using Bluejeans: [https://bluejeans.com/384678066](https://bluejeans.com/384678066).
+We have daily stand-up meetings at 10:00-10:30 EST (typically 15:00-15:30 GMT, 16:00-16:30 CET), using Bluejeans: [https://bluejeans.com/384678066](https://bluejeans.com/384678066).
 
 Everybody is welcome, please join! :slightly_smiling_face: ([More information about the meetings](https://github.com/enarx/enarx/wiki/How-to-contribute))
 
