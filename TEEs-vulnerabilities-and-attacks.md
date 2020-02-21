@@ -4,6 +4,8 @@ This page will attempt to list the know vulnerabilities of the various TEEs of i
 
 They are organised by technology and by date, trying to separate between attacks relating to the hardware itself and those relating to their repsective SDKs.
 
+Each technology will also be introduced by a section presenting its inherent limitations: while not vulnerabilites *per se*, as they are part of of the respective threat models, they can be useful to have in mind when considering the overall picture.
+
 **Note**: this page is very much a work in progress. Any help is welcome to help make it more complete.
 
 # Intel SGX
