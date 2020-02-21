@@ -2,13 +2,16 @@
 
 This page will attempt to list the know vulnerabilities of the various TEEs of interest to the Enarx project, as well as their status ("fixed in version X") and workarounds, if any.
 
-They are organised by technology and by date.
+They are organised by technology and by date, trying to separate between attacks relating to the hardware itself and those relating to their repsective SDKs.
 
 **Note**: this page is very much a work in progress. Any help is welcome to help make it more complete.
 
 # Intel SGX
+## SDK-related
+help welcome :)
 
-## Malware Guard Extension: Using SGX to Conceal Cache Attacks
+## Hardware-related
+### Malware Guard Extension: Using SGX to Conceal Cache Attacks
 - Type:
 - Date: 2017-02
 - By: Graz University of Technology
@@ -18,7 +21,7 @@ They are organised by technology and by date.
 - Fixed in: ?
 
 
-## Prime + Probe
+### Prime + Probe
 - Type: side channel (DRAM cache)
 - Date: 2017
 - By: Graz University of Technology
@@ -28,7 +31,7 @@ They are organised by technology and by date.
 - Fixed in: ?
 
 
-## SgxPectre
+### SgxPectre
 - Type: side channel (Spectre variation)
 - Date: 2018
 - By: Ohio State University
@@ -37,7 +40,7 @@ They are organised by technology and by date.
 - Countermeasures:
 - Fixed in: ?
 
-## Foreshadow
+### Foreshadow
 - Type: speculative execution attack (Spectre variation)
 - Date: 2018-08
 - By: [imec-DistriNet, KU Leuven](https://distrinet.cs.kuleuven.be/), [Technion](https://www.technion.ac.il/en), [University of Michigan](https://www.umich.edu/), [University of Adelaide](https://www.adelaide.edu.au/)/[CSIRO's Data61](https://data61.csiro.au/). Earlier work by [LSDS Group](https://github.com/lsds/spectre-attack-sgx) from the Imperial College London
@@ -46,7 +49,7 @@ They are organised by technology and by date.
 - Countermeasures:
 - Fixed in: ?
 
-## Plundervault
+### Plundervault
 - Type: side channel
 - Date: 2018-08
 - By: 
@@ -55,7 +58,7 @@ They are organised by technology and by date.
 - Countermeasures:
 - Fixed in: ?
 
-## Practical Enclave Malware with Intel SGX
+### Practical Enclave Malware with Intel SGX
 - Type:
 - Date: 2019
 - By: Graz University of Technology
@@ -64,7 +67,7 @@ They are organised by technology and by date.
 - Countermeasures:
 - Fixed in: ?
 
-## MicroScope
+### MicroScope
 - Type: side channel
 - Date: 2019
 - By:
@@ -74,7 +77,11 @@ They are organised by technology and by date.
 - Fixed in: ?
 
 # AMD SEV
-## SEVered
+## SDK-related
+help me :)
+
+## Hardware-related
+### SEVered
 - Type: side channel (page fault)
 - Date: 2018-05
 - By: AISEC Fraunhofer
