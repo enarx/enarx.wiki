@@ -16,7 +16,7 @@
 - [Enarx process flow](https://github.com/enarx/enarx/wiki/Enarx-process-flow)
 - [Enarx Syscall Proxy](https://github.com/enarx/enarx/wiki/Enarx-Syscall-Proxy)
 - [Trusted Execution Environments (TEEs)](https://github.com/enarx/enarx/wiki/TEEs-(Trusted-Execution-Environments))
-  - [Hardware Support](https://github.com/enarx/enarx/wiki/TEE-hardware-support.md)
+  - [Hardware Support](https://github.com/enarx/enarx/wiki/TEE-hardware-support)
   - [AMD SEV](https://github.com/enarx/enarx/wiki/SEV-architectural)  
     [AMD SNP](https://github.com/enarx/enarx/wiki/AMD-SNP)
   - [Intel SGX](https://github.com/enarx/enarx/wiki/SGX-architectural)  
