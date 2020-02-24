@@ -4,4 +4,4 @@ On this page you will find information for developers interested in technical de
 - [Enarx trust architecture](https://github.com/enarx/enarx/wiki/Trust-architecture)
 - [Enarx coding style](https://github.com/enarx/enarx/wiki/Coding-style)
 - [Contribution guide](https://github.com/enarx/enarx/wiki/How-to-contribute)
-- [Library and further reading](https://github.com/enarx/enarx/wiki/Library-further-reading)
+- [Library and further reading](https://github.com/enarx/enarx/wiki/Library-%E2%80%93-Press)
