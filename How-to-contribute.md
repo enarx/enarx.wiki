@@ -164,20 +164,6 @@ be installed with Cargo:
 $ cargo install toml-cli
 ```
 
-These checks can be automatically ran locally before pushing to a remote branch. To learn how, check out
-[Git environment set up -- On your local machine](#on-your-local-machine).
-
-Alternatively, these checks can be ran manually at any time. Navigate to the top-level of the Enarx
-repository and run:
-
-```bash
-$ ./hooks/pre-push
-```
-
-Or, navigate to the crate(s) of interest within the Enarx repository and run `cargo audit`, `cargo fmt`,
-or `cargo test`.
-
-
 ### Git environment set up
 You will also need to set up your git environment if you haven't already done so.
 
@@ -198,8 +184,6 @@ Then add it to your Github profile.
 * Add an "upstream" remote to your local git repo:
   * `git remote add upstream https://github.com/enarx/<enarx_repo.git>`
 * To check the remote repositories: `git remote -v`
-* Enable the Enarx test suite -- this will run all our CI tests locally before push:
-  * `git config core.hooksPath hooks`
 
 ### Working on the code
 * Create a branch for your work:
