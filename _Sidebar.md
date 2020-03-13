@@ -10,13 +10,14 @@
 - [Runtime trust architecture](https://github.com/enarx/enarx/wiki/Runtime-trust-architecture)
 - [Enarx In-Depth Presentation Slides](https://github.com/enarx/enarx/wiki/In-depth-Project-Presentation-(slides))
 
-#### Technical details
+#### Technical documentation
 - [Enarx runtime](https://github.com/enarx/enarx/wiki/Enarx-runtime)
 - [Enarx components](https://github.com/enarx/enarx/wiki/Enarx-components)
 - [Enarx process flow](https://github.com/enarx/enarx/wiki/Enarx-process-flow)
 - [Enarx Syscall Proxy](https://github.com/enarx/enarx/wiki/Enarx-Syscall-Proxy)
 - [Trusted Execution Environments (TEEs)](https://github.com/enarx/enarx/wiki/TEEs-(Trusted-Execution-Environments))
   - [Hardware Support](https://github.com/enarx/enarx/wiki/TEE-hardware-support)
+  - [Vulnerabilities and attacks](https://github.com/enarx/enarx/wiki/TEEs-vulnerabilities-and-attacks)
   - [AMD SEV](https://github.com/enarx/enarx/wiki/SEV-architectural)  
     [AMD SNP](https://github.com/enarx/enarx/wiki/AMD-SNP)
   - [Intel SGX](https://github.com/enarx/enarx/wiki/SGX-architectural)  
