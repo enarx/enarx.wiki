@@ -12,3 +12,7 @@ Neither of these points is to suggest that you shouldn't consider using a Enarx 
 
 ## What's the difference between an HSM and a TEE instance?
 HSM's (Hardware Security Modules) generally provide higher levels of protection than TEEs, but are separate modules, accessed via PCI bus, network, etc.. TEEs are integral to the CPU packages on a motherboard.  Both HSMs and TEE instances can be used as general-function processing units (depending on the model), and both can be programmed for particular uses (e.g. PKCS#11 modules). The cost of HSMs is high (typically thousands of dollars), whereas TEEs are integral to a chipset. The work to program an HSM for a specific task (beyond a modular use) is typically very difficult and highly skilled.
+
+## Further reading
+- [Hardware with TEE support](https://github.com/enarx/enarx/wiki/TEE-hardware-support)
+- [Vulnerabilities in and attacks on TEEs](https://github.com/enarx/enarx/wiki/TEEs-vulnerabilities-and-attacks)
