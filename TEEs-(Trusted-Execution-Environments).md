@@ -16,3 +16,4 @@ HSM's (Hardware Security Modules) generally provide higher levels of protection 
 ## Further reading
 - [Hardware with TEE support](https://github.com/enarx/enarx/wiki/TEE-hardware-support)
 - [Vulnerabilities in and attacks on TEEs](https://github.com/enarx/enarx/wiki/TEEs-vulnerabilities-and-attacks)
+- [Current Trusted Execution Environement Landscape](https://next.redhat.com/2019/12/02/current-trusted-execution-environment-landscape/), long-form article published in February 2020 by members of the Enarx team.
