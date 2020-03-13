@@ -78,6 +78,15 @@ help welcome :)
 - Countermeasures: ?
 - Fixed in: ?
 
+### Load Value Injection (LVI)
+- Type: transient-execution attack ("reverse Meltdown")
+- Date: 2019-03-10
+- By: [imec-DistriNet, KU Leuven](https://distrinet.cs.kuleuven.be/), [Worcester Polytechnic Institute](https://www.wpi.edu/), [Graz University of Technology](https://www.iaik.tugraz.at/), [University of Michigan](https://www.umich.edu/), [University of Adelaide](https://www.adelaide.edu.au/)/[Data61](https://data61.csiro.au/)
+- Paper: https://lviattack.eu/lvi.pdf
+- More info: https://lviattack.eu
+- Countermeasures: Hardware
+- Fixed in: ?
+
 # AMD SEV
 ## SDK-related
 help me :)
