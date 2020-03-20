@@ -16,3 +16,4 @@ Note: needs to be SGX 2
 - 10th Gen Core CPUs: support should be guaranteed
 - 9th Gen Core CPUs: could work, but harder to get to work
 
+A helpful list of hardware with SGX support can be found [here](https://github.com/ayeks/SGX-hardware/).
