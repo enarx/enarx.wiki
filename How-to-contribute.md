@@ -3,6 +3,11 @@ The Enarx project welcomes contributions!
 
 We've tried to compile everything you'll need to get involved with the project here, but if anything is unclear, please come talk to us directly.
 
+## Code of Conduct
+The Enarx project aims to be a welcoming and inclusive community, and to this
+end adheres to and enforces the Contributor Covenant code of conduct. You can read it
+[here](https://github.com/enarx/.github/blob/master/CODE_OF_CONDUCT.md).
+
 ## Communicating
 All project discussion takes place on **Gitter**. Feel free to drop in and say hi! You'll find us here: [![Gitter](https://badges.gitter.im/enarx/community.svg)](https://gitter.im/enarx/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 
