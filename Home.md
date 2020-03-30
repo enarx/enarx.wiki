@@ -18,6 +18,11 @@ We have daily stand-up meetings at 10:00-10:30 EST (currently 14:00-14:30 GMT, 1
 
 Everybody is welcome, please join! :slightly_smiling_face: ([More information about the meetings](https://github.com/enarx/enarx/wiki/How-to-contribute))
 
+**Code of Conduct**
+
+Enarx adheres to the Contributor Covenant code of conduct, which you can read 
+[here](https://github.com/enarx/.github/blob/master/CODE_OF_CONDUCT.md).
+
 ***
 * Architectural
   * [Components](https://github.com/enarx/enarx/wiki/Enarx-components)
