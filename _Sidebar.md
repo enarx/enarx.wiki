@@ -2,7 +2,7 @@
 
 #### General information
 - [Introduction](https://github.com/enarx/enarx/wiki/Enarx-Introduction)
-- [Demo video](https://github.com/enarx/enarx/wiki/Demo-Video)
+- [Demo videos](https://github.com/enarx/enarx/wiki/Demo-Videos)
 - [FAQ](https://github.com/enarx/enarx/wiki/Enarx-FAQ)
 - [The problem Enarx is trying to solve, in one picture](https://github.com/enarx/enarx/wiki/The-problem-Enarx-is-trying-to-solve,-in-one-picture)
 - [Design principles](https://github.com/enarx/enarx/wiki/Design-principles)
