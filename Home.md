@@ -28,7 +28,7 @@ Enarx adheres to the Contributor Covenant code of conduct, which you can read
   * [Components](https://github.com/enarx/enarx/wiki/Enarx-components)
   * [SEV architectural](https://github.com/enarx/enarx/wiki/SEV-architectural)
   * [SGX architectural](https://github.com/enarx/enarx/wiki/SGX-architectural)
-  * [Trust architecture](https://github.com/enarx/enarx/wiki/Trust-architecture)
+  * [Trust architecture](https://github.com/enarx/enarx/wiki/Runtime-trust-architecture)
 * Process
   * [Enarx process flow](https://github.com/enarx/enarx/wiki/Enarx-process-flow)
 * Projects & code (links to github projects external to this wiki)
