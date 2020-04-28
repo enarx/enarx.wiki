@@ -17,13 +17,13 @@ The way you'd pronounce the letter "n", then "arks".  En-arks.  Enarx.  [Simple]
 It's almost Latin for "in the citadel" or "within the stronghold".  [Nathaniel McCallum](https://github.com/npmccallum) and [Mike Bursell](https://github.com/MikeCamel), who are ultimately to blame for the project, are both old/ancient language geeks, and wanted a cool name.  We tried lots: some were rubbish, some were taken.  We chose Enarx, which also (luckily) turned out not to be trademark-encumbered. 
 
 ### Is Enarx open source?
-Absolutely.  All of Enarx is, and always will be, open source.  We use the [Apache 2.0 license](https://github.com/enarx/enarx.github.io/blob/master/LICENSE).
+Absolutely.  All of Enarx is, and always will be, open source.  We use the [Apache 2.0 license](https://github.com/enarx/enarx/blob/master/LICENSE).
 
 ### Who needs Enarx?
 Everybody.  No: really.  Do you have some sensitive data or processes?  Yes, you do.  So you're a potential Enarx user. See also "[Enarx for…](https://github.com/enarx/enarx/wiki/Enarx-Introduction#enarx-for-)" in the Enarx introduction page.
 
 ### Can I use Enarx now?
-(2019-09-01) Sadly not.  We're working hard, and we'd love people to work with us.  We hope to be adding more information very soon, to allow you to get started.  If you want more, or something sooner, please feel free to add an [Issue](https://github.com/enarx/enarx.github.io/issues), and we'll see what we can do.
+(2019-09-01) Sadly not.  We're working hard, and we'd love people to work with us.  We hope to be adding more information very soon, to allow you to get started.  If you want more, or something sooner, please feel free to add an [Issue](https://github.com/enarx/enarx/issues), and we'll see what we can do.
 
 ### What's a TEE?
 A TEE is Trusted Execution Environment.  TEE technology is such a key part of the architecture of Enarx that is has its own page: [TEEs (Trusted Execution Environments)](https://github.com/enarx/enarx/wiki/TEEs-(Trusted-Execution-Environments)).
@@ -47,7 +47,7 @@ There are currently no plans for Enarx to support RT execution.  The architectur
 There's not much here yet, and we're working on that.  You can find information on how to get started over at [How to contribute](https://github.com/enarx/enarx/wiki/How-to-contribute).
 
 ### Does Red Hat own Enarx?
-No single company or organisation "owns" Enarx.  It's open source software.   Copyright on code is owned by whoever contributes it to the project.  For more information, try [this definition](https://opensource.com/resources/what-open-source) from [Opensource.com](https://opensource.com) or our [license page](https://github.com/enarx/enarx.github.io/blob/master/LICENSE) (spoiler: it's Apache 2.0).
+No single company or organisation "owns" Enarx.  It's open source software.   Copyright on code is owned by whoever contributes it to the project.  For more information, try [this definition](https://opensource.com/resources/what-open-source) from [Opensource.com](https://opensource.com) or our [license page](https://github.com/enarx/enarx/blob/master/LICENSE) (spoiler: it's Apache 2.0).
 
 ### Who writes this stuff?
 Well, [Mike Bursell](https://github.com/MikeCamel) wrote quite a lot of this, which is why it's in pristine British English, with the exception of:
