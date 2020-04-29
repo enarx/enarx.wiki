@@ -1,4 +1,4 @@
-![Enarx logo - white on black, a shield with the lower right part as stylised circuit board](https://github.com/enarx/enarx.github.io/blob/master/enarx-black.svg)
+![Enarx logo - white on black, a shield with the lower right part as stylised circuit board](https://github.com/enarx/enarx.github.io/blob/master/assets/images/enarx-black.svg)
 ### What's the point of Enarx?
 Enarx aims to make it simple to deploy workloads to a variety of different TEEs in the cloud, on your premises or elsewhere, and to allow you to have confidence that your application workload is as secure as possible.
 
@@ -9,7 +9,7 @@ You can find a basic introduction here: [Introducing Enarx](https://aliceevebob.
 If you like your information presented visually, here's [the problem we're looking to solve](https://github.com/enarx/enarx/wiki/The-problem-Enarx-is-trying-to-solve,-in-one-picture).
 
 ### How do I pronounce "Enarx"?
-[Enarx pronunciation guide (British English)](https://github.com/enarx/enarx.github.io/raw/master/enarx.mp3)
+[Enarx pronunciation guide (British English)](https://github.com/enarx/enarx.github.io/raw/master/assets/audio/enarx.mp3)
 
 The way you'd pronounce the letter "n", then "arks".  En-arks.  Enarx.  [Simple]( https://www.youtube.com/watch?v=NKHyqjHqQLU&t=66).
 

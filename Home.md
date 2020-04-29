@@ -1,4 +1,4 @@
-![Stylised shield](https://github.com/enarx/enarx.github.io/blob/master/enarx-black.svg)
+![Stylised shield](https://github.com/enarx/enarx.github.io/blob/master/assets/images/enarx-black.svg)
 
 Enarx is an application deployment system enabling applications to run within Trusted Execution Environments (TEEs) without rewriting for particular platforms or SDKs. It handles attestation and delivery into a run-time “Keep” based on WebAssembly, offering developers a wide range of language choices for implementation. Enarx is CPU-architecture independent, enabling the same application code to be deployed across multiple targets, abstracting issues such as cross-compilation and differing attestation mechanisms between hardware vendors. Work is currently underway on AMD SEV and Intel SGX.
 ## Contents

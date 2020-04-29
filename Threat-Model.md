@@ -12,7 +12,7 @@ Enarx is built with these principles in mind:
 
 In short visual form:
 
-![A representation of a computing stack, with "CPU | Firmware" at the bottom and "Application" and "Middleware" at the top. The six layers in between are crossed out.](https://raw.githubusercontent.com/enarx/enarx.github.io/master/images/enarx-trust-stack.png)
+![A representation of a computing stack, with "CPU | Firmware" at the bottom and "Application" and "Middleware" at the top. The six layers in between are crossed out.](https://raw.githubusercontent.com/enarx/enarx.github.io/master/assets/images/enarx-trust-stack.png)
 
 ## Threat model detailed
 

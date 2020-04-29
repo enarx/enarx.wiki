@@ -1,12 +1,13 @@
-Here are two short demo videos of an early build of core Enarx functionality in action.
+Here are two short demo videos of an early build (April 2020) of core Enarx functionality in action.
 
-They show the same example being run on two different underlying physical TEE technologies, [AMD SEV](https://github.com/enarx/enarx/wiki/SEV-architectural) and [Intel SGX](https://github.com/enarx/enarx/wiki/SGX-architectural).
+They show the source code being compiled to the same position independent executable binary and then being run on two different underlying physical TEE technologies, [AMD SEV](https://github.com/enarx/enarx/wiki/SEV-architectural) and [Intel SGX](https://github.com/enarx/enarx/wiki/SGX-architectural).
 
 ## AMD SEV
-In this first example, you can see a Keep being initiated using AMD SEV and executing a simple addition.
+Here, you can see the binary being executed on AMD's SEV architecture.
 
-[![Enarx SEV demo video](https://github.com/enarx/enarx.github.io/blob/master/enarx-SEV-demo-video.gif)](https://raw.githubusercontent.com/enarx/enarx.github.io/master/enarx-SEV-demo-video.webm)
+[![Enarx SEV demo video 2020](https://github.com/enarx/enarx.github.io/blob/master/assets/video/enarx-SEV-demo-video-thumbnail-2020-04.png)](https://raw.githubusercontent.com/enarx/enarx.github.io/master/assets/video/enarx-SEV-demo-video-2020-04.webm)
 
+<!---
 ### Building the demo
 
 Want to try it out for yourself? Make sure you've got everything you need
@@ -57,14 +58,19 @@ Alternatively:
 ```bash
 $ ./target/debug/demo 3 4
 ```
+--->
+
 
 ## Intel SGX
-In this second example, the same thing is done using Intel SGX.
+Here, you can see the binary being executed on Intel's SGX architecture.
 
-[![asciicast](https://asciinema.org/a/IdQsQjspjypMP6rZUVSOt240d.png)](https://asciinema.org/a/IdQsQjspjypMP6rZUVSOt240d)
+[![Enarx SGX demo video 2020](https://github.com/enarx/enarx.github.io/blob/master/assets/video/enarx-SGX-demo-video-thumbnail-2020-04.png)](https://raw.githubusercontent.com/enarx/enarx.github.io/master/assets/video/enarx-SGX-demo-video-2020-04.webm)
 
 # Where to next?
 For more information about Enarx, please refer to the [introduction](https://github.com/enarx/enarx/wiki/Enarx-Introduction) or the [FAQ](https://github.com/enarx/enarx/wiki/Enarx-FAQ)
+
+If you'd also like to see an older demo, you can do so
+[here](https://github.com/enarx/enarx/wiki/Demo-videos-2019).
 
 For more information about Enarx components, please refer to the [Enarx components page](https://github.com/enarx/enarx/wiki/Enarx-components).
 
