@@ -15,10 +15,12 @@ This page contains material that might help you get a deeper understanding of wh
 
 ## Videos
 ### 2020
-- [Community Central: Enarx - Secured, Attested Execution on any Cloud](https://www.youtube.com/watch?v=5wrQSe-IdMI)
+- [Community Central: Enarx - Secured, Attested Execution on any Cloud](https://www.youtube.com/watch?v=5wrQSe-IdMI), with Mike Bursell and Nathaniel McCallum
+- [Running Sensitive Workloads on Untrusted Hosts: Project Enarx](https://www.youtube.com/watch?v=AQD5enwA6aM), RSA 2020 presentation, with Mike Bursell
+- [Enarx - secured, attested execution on any cloud - DevConf.CZ 2020](https://www.youtube.com/watch?v=0MPCT2ocFIo), with [Ben Fischer](https://twitter.com/fischsec)
 ### 2019
 - [Mike explaining Enarx in a nutshell](https://www.youtube.com/watch?v=OWpoPBfyVFU)
-- [Enarx - Attested, Secured Execution with AMD’s SEV - Nathaniel McCallum & David Kaplan](https://www.youtube.com/watch?v=0-ISmJNxGiY)
+- [Enarx - Attested, Secured Execution with AMD’s SEV](https://www.youtube.com/watch?v=0-ISmJNxGiY), with Nathaniel McCallum & AMD's David Kaplan
 
 # Press
 
