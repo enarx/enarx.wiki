@@ -14,7 +14,11 @@ This page contains material that might help you get a deeper understanding of wh
 - [In-depth presentation of Enarx](https://github.com/enarx/enarx/wiki/In-depth-Project-Presentation-(slides))
 
 ## Videos
+### 2020
+- [Community Central: Enarx - Secured, Attested Execution on any Cloud](https://www.youtube.com/watch?v=5wrQSe-IdMI)
+### 2019
 - [Mike explaining Enarx in a nutshell](https://www.youtube.com/watch?v=OWpoPBfyVFU)
+- [Enarx - Attested, Secured Execution with AMD’s SEV - Nathaniel McCallum & David Kaplan](https://www.youtube.com/watch?v=0-ISmJNxGiY)
 
 # Press
 
