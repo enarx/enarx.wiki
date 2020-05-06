@@ -37,7 +37,7 @@ Note: there is also an outreach meeting, on Fridays. Info on the outreach page.
 There are multiple ways you can contribute to the Enarx project.
 
 Enarx is a complex endeavour, and different skills and people are needed to
-build it sucessfully. We strongly believe that everyone should feel welcome
+build it successfully. We strongly believe that everyone should feel welcome
 to contribute to Enarx, and that the more varied the team is, the healthier the
 project will be and the better Enarx will be for it.
 
@@ -53,4 +53,4 @@ With this in mind, here are the current main ways to contribute, but by no means
   outreach](https://github.com/enarx/enarx/wiki/How-to-contribute-outreach)
 
 If you are unsure of how to start contributing, if your skills are useful or
-just cusious, we encourage you to come by our chat or drop in on a daily meeting!
+just curious, we encourage you to come by our chat or drop in on a daily meeting!
