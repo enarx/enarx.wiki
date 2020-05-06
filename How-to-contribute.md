@@ -44,7 +44,7 @@ project will be and the better Enarx will be for it.
 With this in mind, here are the current main ways to contribute, but by no means the only ones:
 
 * [Contribute by writing
-  code](://github.com/enarx/enarx/wiki/How-to-contribute-code)
+  code](https://github.com/enarx/enarx/wiki/How-to-contribute-code)
 * [Contribute by reporting
   bugs](https://github.com/enarx/enarx/wiki/How-to-contribute-bug-reporting)
 * [Contribute by helping with
