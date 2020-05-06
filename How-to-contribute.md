@@ -37,11 +37,13 @@ We have daily stand-up meetings every weekday at 10:00-10:30 EST (currently 15:0
 Like everything else Enarx, these meetings are fully public, and you are more than welcome to join us. If you're a new attendee, please introduce yourself! We promise we won't bite. :slightly_smiling_face: We'll also be happy to answer any questions you may have or engage in any discussions you want to bring up about the project.
 
 To join these meetings, you can:
-- open the link in your browser (and give access to microphone and camera, as
-  you see fit)
+- open [the link](https://bluejeans.com/384678066) in your browser
+  -and give access to microphone and camera, as you see fit
 - [download the Bluejeans desktop app](https://www.bluejeans.com/downloads)
+  -  then enter the meeting ID (384678066)
 - dial-in by phone, following the instructions provided by Blujeans (browser or
-  app). Please only do so if you have no other way of joining or if you Internet
+  app).
+  - Please only do so if you have no other way of joining or if you Internet
 connectivity is too bad to join using the above two methods.
 
 If you'd like to test your setup before joining the meeting, you can use the
@@ -77,8 +79,12 @@ With this in mind, here are the current main ways to contribute, but by no means
   documentation](https://github.com/enarx/enarx/wiki/How-to-contribute-documentation)
 * [Contribute by helping with
   outreach efforts](https://github.com/enarx/enarx/wiki/How-to-contribute-outreach)
+* Contribute by suggesting an RFC (page to come)
 
 If you are unsure of how to start contributing, we suggest you look at the [Contribute by helping with
   documentation](https://github.com/enarx/enarx/wiki/How-to-contribute-documentation)
-page. If you are still unsure whether your skills can be useful or
+page, which will guide you through learning the tools used by the project such
+as writing in Markdown.
+
+If you are still unsure whether your skills can be useful or
 just curious, we encourage you to come by our chat or drop in on a daily meeting!
