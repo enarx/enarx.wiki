@@ -16,7 +16,7 @@ Here are some of the avenues we use:
 - social media
 
 The outreach team meets every Friday at 10:30 EDT / 15:30 BST / 16:30 CET in
-this Bluejeans room: https://bluejeans.com/593819907
+the Bluejeans room: https://bluejeans.com/384678066
 
 Please join us!
 
