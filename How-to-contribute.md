@@ -28,7 +28,7 @@ Please use whatever method you are most comfortable with.
 All project discussion takes place on **Gitter**. Feel free to drop in and say hi! You'll find us here: [![Gitter](https://badges.gitter.im/enarx/community.svg)](https://gitter.im/enarx/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 
 Note: the chat can also be accessed experimentally via [IRC](https://en.wikipedia.org/wiki/Internet_Relay_Chat) and [matrix](https://en.wikipedia.org/wiki/Matrix_(protocol)), as both are currently bridged to Gitter via matrix. There is no guarantee of this being maintained over time however.
-- [matrix room](https://matrix.to/#/!vFlmPpXiSVPXcOgLvz:matrix.org?via=matrix.org))
+- [matrix room](https://matrix.to/#/!vFlmPpXiSVPXcOgLvz:matrix.org?via=matrix.org)
 - IRC #enarx on [freenode](https://freenode.net/)
 
 ### Meetings
