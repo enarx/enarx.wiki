@@ -52,7 +52,7 @@ help welcome :)
 - Fixed in: ?
 
 ### Plundervolt
-- Type: side channel
+- Type: Side channel (subtype: fault injection attack)
 - Date: 2019-07
 - By: [University of Birmingham](https://www.birmingham.ac.uk/research/centre-for-cyber-security-and-privacy/index.aspx), [imec-DistriNet, KU Leuven](https://distrinet.cs.kuleuven.be/), [Graz University of Technology](https://www.iaik.tugraz.at/)
 - Paper: https://plundervolt.com/doc/plundervolt.pdf
