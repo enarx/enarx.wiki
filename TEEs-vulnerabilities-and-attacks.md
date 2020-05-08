@@ -51,14 +51,15 @@ help welcome :)
 - Countermeasures:
 - Fixed in: ?
 
-### Plundervault
+### Plundervolt
 - Type: side channel
-- Date: 2018-08
-- By: 
-- Paper:
-- More info: https://en.wikipedia.org/wiki/Plundervault_(security_vulnerability)
-- Countermeasures:
-- Fixed in: ?
+- Date: 2019-07
+- By: [University of Birmingham](https://www.birmingham.ac.uk/research/centre-for-cyber-security-and-privacy/index.aspx), [imec-DistriNet, KU Leuven](https://distrinet.cs.kuleuven.be/), [Graz University of Technology](https://www.iaik.tugraz.at/)
+- Paper: https://plundervolt.com/doc/plundervolt.pdf
+- More info: https://plundervolt.com/
+- Countermeasures: From the paper: "... countermeasures cannot be implemented at the level of the untrusted
+OS or in the untrusted runtime components. Instead, two possible approaches to mitigating Plundervolt are possible: preventing unsafe undervolting directly at the level of the CPU hardware and microcode, or hardening the trusted in-enclave code itself against faults."
+- Fixed in: N/A
 
 ### Practical Enclave Malware with Intel SGX
 - Type:
