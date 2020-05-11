@@ -53,11 +53,11 @@ self-test room: https://bluejeans.com/111
 Our usual routine is to have a quick round-the-horn discussion of the team's daily activities, followed by project board review.
 
 We discuss a different board each day of the week:
-- Monday: Infrastructure
-- Tuesday: SEV / kernel
-- Wednesday: Triage, conferences, and questions
-- Thursday: WebAssembly
-- Friday: SGX
+- Monday: [Infrastructure](https://github.com/enarx/enarx/projects/6)
+- Tuesday: [SEV](https://github.com/enarx/enarx/projects/4) / kernel
+- Wednesday: Triage, [conferences](https://github.com/enarx/enarx/projects/1), and questions
+- Thursday: [WebAssembly](https://github.com/enarx/enarx/projects/8)
+- Friday: [SGX](https://github.com/enarx/enarx/projects/3)
 
 Note: there is also an outreach meeting, on Fridays. Info on the [outreach](https://github.com/enarx/enarx/wiki/How-to-contribute-outreach) page.
 
