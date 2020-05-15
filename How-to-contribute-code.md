@@ -172,7 +172,7 @@ On Github, go to your personal repo (the one you `git clone`d earlier) and find 
 You can then click on  "New pull request".
 
 If your PR includes multiple commits, explain what you are trying to achieve, to give context to the reviewers.
-If your code fixes a specific issue, mentioning that issue (with \#issue_number) is helpful too. Doing so — by effectively saying something such as: "Fixes #123" — will close the corresponding issue when your PR is accepted.
+If your code fixes a specific issue, mentioning that issue (with \#issue_number) is helpful too. Doing so — by effectively saying something such as: "Fixes #123" — will close the corresponding issue when your PR is accepted. Make sure to properly link to the issue with the [correct keywords](https://help.github.com/en/enterprise/2.16/user/github/managing-your-work-on-github/closing-issues-using-keywords).
 
 Once you are ready, click on "Create pull request".
 
@@ -183,6 +183,7 @@ Our recommendation is to commit incrementally, whether it works or not, and to p
 
 When your code is at a point at which you're ready to merge it, squash all the "stream of consciousness" commits into a series of logical commits. This helps maintain a history of code changes that is both truthfull and readable to others.
 
+Also, make sure that your commit messages follow these conventions in order to be clear and maintainable: [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/).
 
 ### Keeping your code up to date with the project's code
 As the project keeps moving, the code base will change. Once changes have been made to the Enarx repo, to keep your local version of the code up to date:
