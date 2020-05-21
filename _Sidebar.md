@@ -33,6 +33,7 @@
   - [bugs](https://github.com/enarx/enarx/wiki/How-to-contribute-bug-reporting)
   - [outreach](https://github.com/enarx/enarx/wiki/How-to-contribute-outreach)
   - [documentation](https://github.com/enarx/enarx/wiki/How-to-contribute-documentation)
+  - [RFCs](https://github.com/enarx/enarx/wiki/How-to-contribute-RFC)
 - [Developer resources](https://github.com/enarx/enarx/wiki/Developer-Resources)
 - [Coding style](https://github.com/enarx/enarx/wiki/Coding-Style)
 - [Reproducible builds and dev/testing environments](https://github.com/enarx/enarx/wiki/Reproducible-builds-and-testing-environments)
