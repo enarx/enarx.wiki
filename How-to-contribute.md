@@ -79,7 +79,8 @@ With this in mind, here are the current main ways to contribute, but by no means
   documentation](https://github.com/enarx/enarx/wiki/How-to-contribute-documentation)
 * [Contribute by helping with
   outreach efforts](https://github.com/enarx/enarx/wiki/How-to-contribute-outreach)
-* Contribute by suggesting an RFC (page to come)
+* [Contribute by suggesting an
+  RFC](https://github.com/enarx/enarx/wiki/How-to-contribute-RFC)
 
 If you are unsure of how to start contributing, we suggest you look at the [Contribute by helping with
   documentation](https://github.com/enarx/enarx/wiki/How-to-contribute-documentation)
