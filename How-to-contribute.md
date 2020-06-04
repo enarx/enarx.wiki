@@ -25,11 +25,10 @@ There are three ways you can ask questions:
 Please use whatever method you are most comfortable with.
 
 ### Communicating
-All project discussion takes place on **Gitter**. Feel free to drop in and say hi! You'll find us here: [![Gitter](https://badges.gitter.im/enarx/community.svg)](https://gitter.im/enarx/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
+All project discussion takes place on **Rocket Chat**. Feel free to drop in and say hi!
 
-Note: the chat can also be accessed experimentally via [IRC](https://en.wikipedia.org/wiki/Internet_Relay_Chat) and [matrix](https://en.wikipedia.org/wiki/Matrix_(protocol)), as both are currently bridged to Gitter via matrix. There is no guarantee of this being maintained over time however.
-- [matrix room](https://matrix.to/#/!vFlmPpXiSVPXcOgLvz:matrix.org?via=matrix.org)
-- IRC #enarx on [freenode](https://freenode.net/)
+You can find us here: [chat.enarx.io](https://chat.enarx.io)
+
 
 ### Meetings
 We have daily stand-up meetings every weekday at 10:00-10:30 EST (currently 15:00-15:30 BST, 16:00-16:30 CET), using Bluejeans: [here's the call link](https://bluejeans.com/384678066).
@@ -82,8 +81,8 @@ With this in mind, here are the current main ways to contribute, but by no means
 * [Contribute by suggesting an
   RFC](https://github.com/enarx/enarx/wiki/How-to-contribute-RFC)
 
-If you are unsure of how to start contributing, we suggest you look at the [Contribute by helping with
-  documentation](https://github.com/enarx/enarx/wiki/How-to-contribute-documentation)
+### Getting started
+If you are unsure of how to start contributing, we suggest you look at the [getting started](https://github.com/enarx/enarx/wiki/How-to-contribute-getting-started)
 page, which will guide you through learning the tools used by the project such
 as writing in Markdown.
 
