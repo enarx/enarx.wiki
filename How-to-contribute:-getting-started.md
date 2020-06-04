@@ -48,5 +48,8 @@ connectivity is too bad to join using the above two methods.
 If you'd like to test your setup before joining the meeting, you can use the
 self-test room: https://bluejeans.com/111
 
+In-meeting tips:
+- when someone's screen is being presented, you can click the 1:1 button at the middle bottom of the Bluejeans screen to switch from "fit to screen" to "original ratio" and see more details, if need be
+
 ## Anything else?
 That's it! At this point, you should have everything you need to start contributing. If you feel anything is missing here, please let us know.
