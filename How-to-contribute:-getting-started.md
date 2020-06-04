@@ -1,0 +1,52 @@
+# Get started
+
+Here are a few resources to help you get started with contributing to Enarx (and to free and open source projects in general).
+
+The idea here is to get you familiarised with the contribution process and the tools in a general sense, and used to the project itself which is rather complex, allowing you to be "waiting, but not idle" as you find where you want to contribute.
+
+## Learn about contributing to open source
+If you are new to contributing, [Opensource.com's guide on how to contribute](https://opensource.guide/how-to-contribute/) is a good place to start.
+
+## Learn how to use Markdown
+Enarx makes extensive use of Github functionality, which in turns relies on Markdown as a way to write and format text. If you are unfamiliar wit Markdown, you learn more about [mastering Markdown](https://guides.github.com/features/mastering-markdown/).
+
+## Create a Github account
+To contribute to Enarx, you will need a Github account to be able to open issues (see below), [contribute code](https://github.com/enarx/enarx/wiki/How-to-contribute-code) or help [improve the documentation](https://github.com/enarx/enarx/wiki/How-to-contribute-documentation). You can do so [here](https://github.com/join).
+
+Note that you do not need to use your personal information to create an account if you don't feel comfortable using your real name, for instance. Friendly reminder however that the [Code of Conduct](https://github.com/enarx/.github/blob/master/CODE_OF_CONDUCT.md) still applies, of course.
+
+## Join the chat
+As mentioned on the main [how to contribute page](https://github.com/enarx/enarx/wiki/How-to-contribute), you can join the chat at [chat.enarx.io](https://chat.enarx.io) and come say hi, ask questions, or just read the conversation.
+
+## Understand how "issues" work
+One of the Github functionalities with make heavy use of are "issues", which is a generic term to describe things we want to keep track of, bugs or improvement ideas.
+Github has several explainers on issues:
+- [Mastering issues](https://guides.github.com/features/issues/)
+- [About issues](https://help.github.com/en/github/managing-your-work-on-github/about-issues)
+You can see the Enarx issues [here](https://github.com/enarx/enarx/issues)
+
+## Understand what issues boards are
+We use "boards" to collect all issues related to one aspect of the project, such as the project's technical infrastructure, everything that has to do with WebAssembly, or conferences at which the project may be presented.
+
+You can see the various boards (projects, in Github parlance) here: https://github.com/enarx/enarx/projects
+
+## Join meetings & board review
+Also mentioned on the main how to contribute page, we host daily meetings every weekday at 10:00-10:30 EST (currently 15:00-15:30 BST, 16:00-16:30 CET), where you can come say hi, ask questions, or just listen to leran more about what's happening in the project.
+
+The meetings happen on Bluejeans: [here's the call link](https://bluejeans.com/384678066).
+
+To join these meetings, you can:
+- open [the link](https://bluejeans.com/384678066) in your browser
+  -and give access to microphone and camera, as you see fit
+- [download the Bluejeans desktop app](https://www.bluejeans.com/downloads)
+  -  then enter the meeting ID (384678066)
+- dial-in by phone, following the instructions provided by Blujeans (browser or
+  app).
+  - Please only do so if you have no other way of joining or if you Internet
+connectivity is too bad to join using the above two methods.
+
+If you'd like to test your setup before joining the meeting, you can use the
+self-test room: https://bluejeans.com/111
+
+
+That's it! At this point, you should have everything you need to start contributing. If you feel anything is missing here, please let us know.
