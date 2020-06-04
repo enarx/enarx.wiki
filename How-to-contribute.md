@@ -4,7 +4,7 @@ The Enarx project welcomes contributions!
 We've tried to compile everything you'll need to get involved with the project here, but if anything is unclear, please come talk to us directly.
 
 This page aims to:
-1. give you the basic tools to participate in the project and
+1. give you the basic information and tools to participate in the project and
 2. help you find out more about the various ways to contribute.
 
 ## Contributing: communicating, meeting and code of conduct
@@ -35,7 +35,7 @@ We have daily stand-up meetings every weekday at 10:00-10:30 EST (currently 15:0
 
 Like everything else Enarx, these meetings are fully public, and you are more than welcome to join us. If you're a new attendee, please introduce yourself! We promise we won't bite. :slightly_smiling_face: We'll also be happy to answer any questions you may have or engage in any discussions you want to bring up about the project.
 
-Fore more help on how to join these meetings, please go to our [getting started page](https://github.com/enarx/enarx/wiki/How-to-contribute:-getting-started#join-meetings--board-review)
+Fore more technical help on how to join these meetings, please go to our [getting started page](https://github.com/enarx/enarx/wiki/How-to-contribute:-getting-started#join-meetings--board-review)
 
 
 #### Meeting structure and focus
@@ -72,8 +72,7 @@ With this in mind, here are the current main ways to contribute, but by no means
   RFC](https://github.com/enarx/enarx/wiki/How-to-contribute-RFC)
 
 ### Getting started
-If you are unsure of how to start contributing, we suggest you look at the [getting started](https://github.com/enarx/enarx/wiki/How-to-contribute-getting-started)
-page, which will guide you through learning the tools used by the project and provide a path you can follow.
+If you are unsure of how to start contributing, we suggest you look at the [getting started](https://github.com/enarx/enarx/wiki/How-to-contribute:-getting-started) page, which will guide you through learning the tools used by the project and provide a path you can follow.
 
 If you are still unsure whether your skills can be useful or
 just curious, we encourage you to come by our chat or drop in on a daily meeting!
