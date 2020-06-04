@@ -31,7 +31,7 @@ We use "boards" to collect all issues related to one aspect of the project, such
 You can see the various boards (projects, in Github parlance) here: https://github.com/enarx/enarx/projects
 
 ## Join meetings & board review
-Also mentioned on the main how to contribute page, we host daily meetings every weekday at 10:00-10:30 EST (currently 15:00-15:30 BST, 16:00-16:30 CET), where you can come say hi, ask questions, or just listen to leran more about what's happening in the project.
+Also mentioned on the main how to contribute page, we host daily meetings every weekday at 10:00-10:30 EST (currently 15:00-15:30 BST, 16:00-16:30 CET), where you can come say hi, ask questions, or just listen to learn more about what's happening in the project.
 
 The meetings happen on Bluejeans: [here's the call link](https://bluejeans.com/384678066).
 
@@ -48,5 +48,5 @@ connectivity is too bad to join using the above two methods.
 If you'd like to test your setup before joining the meeting, you can use the
 self-test room: https://bluejeans.com/111
 
-
+## Anything else?
 That's it! At this point, you should have everything you need to start contributing. If you feel anything is missing here, please let us know.
