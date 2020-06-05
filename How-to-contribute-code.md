@@ -60,7 +60,7 @@ These instructions are still a bit minimal, we will make them more complete in t
 ```bash
 # dnf install openssl-devel
 ```
-`musl` packages are now included in Fedora. However, they needs to be enabled on RHEL like so:
+`musl` packages are now included in Fedora. However, they need to be enabled on RHEL like so:
  
 ```bash
 # dnf copr enable taocris/musl 
