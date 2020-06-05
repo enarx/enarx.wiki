@@ -55,9 +55,9 @@ These instructions are still a bit minimal, we will make them more complete in t
  
 #### Fedora, Red Hat Enterprise Linux (RHEL)
  
-`musl` is now included in Fedora, so the following 2 steps are only required if you are using RHEL
+`musl` is now included in Fedora
+Install `musl` on RHEL like so:
  
-To do so:
 ```bash
 # dnf copr enable taocris/musl
 # dnf install musl-devel musl-libc-static musl-gcc musl-clang  
