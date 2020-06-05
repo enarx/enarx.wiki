@@ -55,7 +55,7 @@ These instructions are still a bit minimal, we will make them more complete in t
  
 #### Fedora, Red Hat Enterprise Linux (RHEL)
  
- The `openssl-devel` package can be installed like so:
+`openssl-devel` package can be installed like so:
  
 ```bash
 # dnf install openssl-devel
