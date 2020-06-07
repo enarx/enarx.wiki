@@ -3,11 +3,11 @@ The Enarx project welcomes contributions!
  
 Would you like to help with the development of Enarx?
  
-This page will guide you towards submiting your first pull request.
+This page will guide you towards submitting your first pull request.
  
 There are many different skills needed to build Enarx, from low-level assembly
 code for platform-specific enablement (think SGX, SEV, etc.) to kernel-related  
-work, from WebAssembly to building and maintaining our infrastracture and automated
+work, from WebAssembly to building and maintaining our infrastructure and automated
 integration and testing (CI/CD), and more, so please don't hesitate to try your
 hand at any of these or to come and talk to us.
  
@@ -35,7 +35,7 @@ Contributing code to the Enarx project follows this overall methodology:
  
 With this general plan in mind, there are a few more recommendations you should follow:
  
-1. make sure that everything you're doing is in Github.
+1. make sure that everything you're doing is in GitHub.
    It doesn't matter if it's not perfect. Churn is expected, but we need the code there to start with.
 2. ensure that no single issue should take more than 1-2 days to complete.
    If you have an issue that will take more time, then break it down into separate issues, and link them (under the top issue if required).
@@ -48,7 +48,7 @@ We are always willing to discuss ways to improve this set of guidelines, if for 
  
  
 ### Coding style
-We adhere to upstream Rust coding style guidelines. For more information about the Enarx coding style, plese refer to our [documentation on this subject](https://github.com/enarx/enarx/wiki/Coding-style).
+We adhere to upstream Rust coding style guidelines. For more information about the Enarx coding style, please refer to our [documentation on this subject](https://github.com/enarx/enarx/wiki/Coding-style).
  
 ### Enarx Development Environment set up
 These instructions are still a bit minimal, we will make them more complete in the near future.
@@ -140,12 +140,12 @@ Then add it to your Github profile.
   * `git push`
 * If this is your first commit on your new branch, you will need to create the new branch remotely before pushing to it. This can all be done in one command with: `git push --set-upstream origin <your-branch-name>`. Git should suggest this as a command when a regular push fails.
  
-With this, your code is visible in your personal repo on Github and can be shown to others, for instance.
+With this, your code is visible in your personal repo on GitHub and can be shown to others, for instance.
  
 ### Contributing your code
-When you consider your code to be ready, you can make a request for that code to be reviewed and, if al goes well, merged into the main code base: a Pull Request (or PR).
+When you consider your code to be ready, you can make a request for that code to be reviewed and, if all goes well, merged into the main code base: a Pull Request (or PR).
  
-On Github, go to your personal repo (the one you `git clone`d earlier) and find the branch you worked on. You can see your branches at: `https://github.com/<your_username>/<enarx_repo>/branches`.
+On GitHub, go to your personal repo (the one you `git clone`d earlier) and find the branch you worked on. You can see your branches at: `https://github.com/<your_username>/<enarx_repo>/branches`.
  
 You can then click on  "New pull request".
  
@@ -159,7 +159,7 @@ You have just contributed code to the project, thanks!
 #### How often to commit, how often to make pull requests?
 Our recommendation is to commit incrementally, whether it works or not, and to push it to your *personal* repo.
  
-When your code is at a point at which you're ready to merge it, squash all the "stream of consciousness" commits into a series of logical commits. This helps maintain a history of code changes that is both truthfull and readable to others.
+When your code is at a point at which you're ready to merge it, squash all the "stream of consciousness" commits into a series of logical commits. This helps maintain a history of code changes that is both truthful and readable to others.
  
 Also, make sure that your commit messages follow these conventions in order to be clear and maintainable: [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/).
  
