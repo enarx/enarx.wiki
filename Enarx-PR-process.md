@@ -1,4 +1,4 @@
-You've followed our [coding style guidelines](https://github.com/enarx/enarx/wiki/Coding-style) and steps on [How to Contribute Code](https://github.com/enarx/enarx/wiki/How-to-contribute-code#working-on-the-code), and now you're ready to submit a PR to Enarx. Here's a quick guide on how to do it.
+You've followed our [coding style guidelines](https://github.com/enarx/enarx/wiki/Coding-style) and steps on [how to contribute code](https://github.com/enarx/enarx/wiki/How-to-contribute-code#working-on-the-code), and now you're ready to submit a PR to Enarx. Here's a quick guide on how to do it.
 
 ### Check that your code is really ready
 
