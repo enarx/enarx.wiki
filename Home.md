@@ -8,7 +8,7 @@ Enarx is an application deployment system enabling applications to run within Tr
 ***
 **Chat**
 
-Gitter chat [![Gitter](https://badges.gitter.im/enarx/community.svg)](https://gitter.im/enarx/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
+[Rocket chat](https://chat.enarx.io)
 
 IRC: #enarx on [freenode](https://freenode.net/)
 
