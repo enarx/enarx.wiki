@@ -8,7 +8,16 @@ The idea here is to get you familiarised with the contribution process and the t
 If you are new to contributing, [Opensource.com's guide on how to contribute](https://opensource.guide/how-to-contribute/) is a good place to start.
 
 ## Learn how to use Markdown
-Enarx makes extensive use of Github functionality, which in turns relies on Markdown as a way to write and format text. If you are unfamiliar wit Markdown, you learn more about [mastering Markdown](https://guides.github.com/features/mastering-markdown/).
+Enarx makes extensive use of Github functionality, which in turns relies on Markdown as a way to write and format text (both code and documents). If you are unfamiliar wit Markdown, you learn more about [mastering Markdown](https://guides.github.com/features/mastering-markdown/).
+
+### About wrapping text
+It is common practice to "wrap" text at a certain number of characters, that is, make each line no more than a certain number of characters. In the Enarx project, we wrap text at 80 characters.
+
+How to configure your text editor or [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment) to to do so will vary. However, you can always use the following command to show a wrapped version of your text at 80 characters, provided you are using a UNIX-based system (Linux, BSD, macOS):
+`fold -w 80 -s my_text_file.txt`
+
+To directly save that output to a new file:
+`fold -w 80 -s my_text_file.txt > my_text_file_wrapped.txt`
 
 ## Create a Github account
 To contribute to Enarx, you will need a Github account to be able to open issues (see below), [contribute code](https://github.com/enarx/enarx/wiki/How-to-contribute-code) or help [improve the documentation](https://github.com/enarx/enarx/wiki/How-to-contribute-documentation). You can do so [here](https://github.com/join).
