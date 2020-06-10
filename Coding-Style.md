@@ -29,7 +29,9 @@ Pull requests to Enarx repositories should contain **logical commits**. In other
 
 To that end, **merge commits are strictly not allowed**. It is expected that any code up for a pull request will be rebased on top of the upstream Enarx repository's `master` branch. Fast-forward-only merges are acceptable if needed.
 
-[This quick video](https://www.youtube.com/watch?v=AJqup7axNX8) outlines the two predominant Git merging strategies. We follow fast-forward merging (the one on the left).
+We recommend reading this [excellent article](https://chris.beams.io/posts/git-commit/) to understand how to write a good git commit message.
+
+If you want to learn more about merging, [this quick video](https://www.youtube.com/watch?v=AJqup7axNX8) outlines the two predominant Git merging strategies. We follow fast-forward merging (the one on the left).
 
 # Where to next?
 For more about contributing in general, please read our guide on [how to contribute](https://github.com/enarx/enarx/wiki/How-to-contribute).
