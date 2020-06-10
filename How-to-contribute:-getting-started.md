@@ -13,10 +13,10 @@ Enarx makes extensive use of Github functionality, which in turns relies on Mark
 ### About wrapping text
 It is common practice to "wrap" text at a certain number of characters, that is, make each line no more than a certain number of characters. In the Enarx project, we wrap text at 80 characters.
 
-How to configure your text editor or [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment) to to do so will vary. However, you can always use the following command to show a wrapped version of your text at 80 characters, provided you are using a UNIX-based system (Linux, BSD, macOS):
+How to configure your text editor or [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment) to to do so will vary. However, you can always use the following command to show a wrapped version of your text at 80 characters, provided you are using a UNIX-based system (Linux, BSD, macOS):  
 `fold -w 80 -s my_text_file.txt`
 
-To directly save that output to a new file:
+To directly save that output to a new file:  
 `fold -w 80 -s my_text_file.txt > my_text_file_wrapped.txt`
 
 ## Create a Github account
