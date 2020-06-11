@@ -1,5 +1,7 @@
 You've followed our [coding style guidelines](https://github.com/enarx/enarx/wiki/Coding-style) and steps on [how to contribute code](https://github.com/enarx/enarx/wiki/How-to-contribute-code#working-on-the-code), and now you're ready to submit a PR to Enarx. Here's a quick guide on how to do it.
 
+This guide assumes that you have [forked our repo](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) and are working on a local feature branch of your fork. It also assume that you have set our repo as a remote named "upstream" on your fork as described [here](https://github.com/enarx/enarx/wiki/How-to-contribute-code#on-your-local-machine).
+
 ### Check that your code is really ready
 
 * You should run a quick `cargo fmt` in all the crates where you've made changes and run `cargo test` and `cargo make ci-flow` to double check that your changes didn't break functionality.
@@ -30,6 +32,13 @@ Alternatively, you can use `git rebase -i HEAD~1`. Mark the commit with `r` or `
 Ideally, you've been incrementally [pulling changes from upstream into your code](https://github.com/enarx/enarx/wiki/How-to-contribute-code#keeping-your-code-up-to-date-with-the-projects-code) as you work. However, sometimes you will finish some work and realize you don't have the latest code from upstream. Fixing this is easy:
 
 Make sure you've done a `git commit` on your branch. Ideally you will also have squashed your commits as described above. Then issue:
+
+```
+git fetch upstream
+git rebase upstream/master
+```
+
+or alternatively:
 
 ```
 git checkout master
