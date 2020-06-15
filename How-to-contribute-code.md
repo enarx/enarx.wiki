@@ -107,6 +107,21 @@ to regularly check dependencies for any known security vulnerabilities. Contribu
 $ cargo install cargo-make
 ```
 
+The Enarx project makes heavy use of `cargo-make` to build and test code. We turned to `cargo-make` due to limitations with Rust's default handling of workspaces. Please familiarize yourself with some of the core workflows we use `cargo-make` for as it will come in handy during the contribution process.
+
+Note that we are assuming the following commands are ran from the root of the Enarx repository, however, many of these will also work if you're in a crate directory (such as `build` or `test`).
+
+* `cargo make ci-flow`: run the entire continuous integration (CI) suite tests locally on your machine. We encourage you to run this before opening a PR as it will likely provide you feedback faster than our CI machines and save you the trouble of having to force push.
+
+* `cargo make integration-ci`: run the entire CI suite tests _and_ the integration tests. This is only useful if you have special hardware. No worries if you don't, Enarx's CI will soon run these tests for you.
+
+* `cargo make build`: build all the packages in the workspace.
+
+* `cargo make test`: test all the packages in the workspace.
+
+* `cargo make format`: run `cargo fmt` on each package in the workspace.
+
+* `cargo make clean`: run `cargo clean` on each package in the workspace.
  
 ### Git environment set up
 You will also need to set up your git environment if you haven't already done so.
