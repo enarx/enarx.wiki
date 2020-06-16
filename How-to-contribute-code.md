@@ -56,30 +56,34 @@ These instructions are still a bit minimal, we will make them more complete in t
 #### Fedora, Red Hat Enterprise Linux (RHEL)
  
 `openssl-devel` package can be installed like so:
- 
+
 ```bash
 # dnf install openssl-devel
 ```
 `musl` packages are now included in Fedora. However, they need to be enabled on RHEL like so:
- 
+
 ```bash
 # dnf copr enable taocris/musl 
  ```
- 
+
 `musl` packages can be installed on Fedora and RHEL like so:
-  
+
 ```bash
 # dnf install musl-devel musl-libc-static musl-gcc musl-clang  
 ```
- 
 
- 
+
+
 #### Debian, Ubuntu
- 
-Additional packages:
+You will need these additional packages:
 * libssl-dev
 * musl-dev
 * musl-tools
+
+To install:
+```bash
+# apt install libssl-dev musl-dev musl-tools
+```
  
 #### Rust
  
