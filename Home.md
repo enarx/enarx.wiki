@@ -8,9 +8,8 @@ Enarx is an application deployment system enabling applications to run within Tr
 ***
 **Chat**
 
-[Rocket chat](https://chat.enarx.io)
+We are on [Rocket Chat](https://chat.enarx.io), come talk with us!
 
-IRC: #enarx on [freenode](https://freenode.net/)
 
 **Meetings**
 
