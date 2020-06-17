@@ -25,6 +25,8 @@ end adheres to and enforces the Contributor Covenant code of conduct. You can re
 [here](https://github.com/enarx/.github/blob/master/CODE_OF_CONDUCT.md).
  
 ## Code
+If you've never contributed code to an open source project, [this page](https://www.dataschool.io/how-to-contribute-on-github/) will walk you through the whole process and should be very helpful.
+
 Contributing code to the Enarx project follows this overall methodology:
 1. fork the code to your account
 2. make improvements
