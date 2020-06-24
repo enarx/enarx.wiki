@@ -10,6 +10,12 @@ If you are new to contributing, [Opensource.com's guide on how to contribute](ht
 ## Learn how to use Markdown
 Enarx makes extensive use of Github functionality, which in turns relies on Markdown as a way to write and format text (both code and documents). If you are unfamiliar wit Markdown, you learn more about [mastering Markdown](https://guides.github.com/features/mastering-markdown/).
 
+### Testing out Markdown in Github
+If you'd like to be able to make experiments in using Markdown on github, you can use the wiki in your personal fork of Enarx, such as:  
+`https://github.com/<your_github_username>/enarx/wiki`  
+You'll have to fork the Enarx git repository first, a step which is covered in the wiki article on [how to contribute code](https://github.com/enarx/enarx/wiki/How-to-contribute-code#on-the-github-side). (You can also follow other guides online on how to fork a Github repo to your own account, such as step 2 on [this guide](https://www.dataschool.io/how-to-contribute-on-github/).)
+
+
 ### About wrapping text
 It is common practice to "wrap" text at a certain number of characters, that is, make each line no more than a certain number of characters. In the Enarx project, we wrap text at 80 characters.
 
