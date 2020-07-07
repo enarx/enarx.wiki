@@ -48,3 +48,6 @@ The [WASI](https://wasi.dev/) layer is provided by Enarx, and is an interface fo
 **Status:**  Trusted :green_heart:
 
 The application layer is the workload provided by the client to run within the Enarx Keep.  It is not provided by Enarx, but is considered trusted by the client as it was provided by them.
+
+Here is another view of the detail of Enarx components:  
+![Enarx component details image](https://github.com/enarx/enarx.github.io/blob/master/assets/images/enarx-component-details.png)
