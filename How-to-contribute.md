@@ -27,7 +27,7 @@ Please use whatever method you are most comfortable with.
 ### Communicating
 All project discussion takes place on **Rocket Chat**. Feel free to drop in and say hi!
 
-You can find us here: [chat.enarx.io](https://chat.enarx.io)
+You can find us here: [chat.enarx.dev](https://chat.enarx.dev)
 
 
 ### Meetings

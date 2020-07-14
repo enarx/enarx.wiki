@@ -31,7 +31,7 @@ To contribute to Enarx, you will need a Github account to be able to open issues
 Note that you do not need to use your personal information to create an account if you don't feel comfortable using your real name, for instance. Friendly reminder however that the [Code of Conduct](https://github.com/enarx/.github/blob/master/CODE_OF_CONDUCT.md) still applies, of course.
 
 ## Join the chat
-As mentioned on the main [how to contribute page](https://github.com/enarx/enarx/wiki/How-to-contribute), you can join the chat at [chat.enarx.io](https://chat.enarx.io) and come say hi, ask questions, or just read the conversation.
+As mentioned on the main [how to contribute page](https://github.com/enarx/enarx/wiki/How-to-contribute), you can join the chat at [chat.enarx.dev](https://chat.enarx.dev) and come say hi, ask questions, or just read the conversation.
 
 ## Understand how "issues" work
 One of the Github functionalities with make heavy use of are "issues", which is a generic term to describe things we want to keep track of, bugs or improvement ideas.
