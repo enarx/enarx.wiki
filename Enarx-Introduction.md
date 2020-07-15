@@ -13,7 +13,7 @@ If you have sensitive data, or you're running sensitive workloads on your premis
 Specific applications which could employ Enarx to increase their security include: code execution on "at risk" hosts (e.g. automotive use, set-top boxes, Edge deployments, mobile security assets); sensitive configuration (e.g. firewall or networking); cryptographic key management (e.g. key generation, PKCS#11 key stores); logging; payment processing; policy management; proprietary algorithms (e.g. banking algorithms, big data); personal identifiable data processing (e.g. for GDPR protection or healthcare apps); remote agents (e.g. auditing or logging functions); software builds; security protocol termination points (e.g. TLS, IPSec).
 
 ### Running Enarx
-(2019-09-01) Enarx is currently still being built and it is not yet possible to run it. We're working hard on it and we'd love people to work with us. We hope to be adding more information very soon, to allow you to get started.
+(2020-07-01) Enarx is currently still being built and it is not yet possible to run it. We're working hard on it and we'd love people to work with us. We hope to be adding more information very soon, to allow you to get started.
 
 ### Resources
 * [Trust no-one, run everywhere - introducing Enarx](https://next.redhat.com/2019/08/16/trust-no-one-run-everywhere-introducing-enarx/) - now + Next - a Red Hat blog
@@ -39,4 +39,5 @@ Please have a look at the [How to contribute](https://github.com/enarx/enarx/wik
 ## Where to next?
 You may want to read the [FAQ](https://github.com/enarx/enarx/wiki/Enarx-FAQ), learn more about [TEEs](https://github.com/enarx/enarx/wiki/TEEs-(Trusted-Execution-Environments)), look at the [components](https://github.com/enarx/enarx/wiki/Enarx-components) that make up Enarx, or get a vision of the Enarx [process flow](https://github.com/enarx/enarx/wiki/Enarx-process-flow).
 
-Want to chat with us? Join our Gitter channel: [![Gitter](https://badges.gitter.im/enarx/community.svg)](https://gitter.im/enarx/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
+You are also very welcome to join our chat:
+[chat.enarx.dev](https://chat.enarx.dev)
