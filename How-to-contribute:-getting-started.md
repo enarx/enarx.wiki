@@ -38,6 +38,7 @@ One of the Github functionalities with make heavy use of are "issues", which is 
 Github has several explainers on issues:
 - [Mastering issues](https://guides.github.com/features/issues/)
 - [About issues](https://help.github.com/en/github/managing-your-work-on-github/about-issues)
+
 You can see the Enarx issues [here](https://github.com/enarx/enarx/issues)
 
 ## Understand what issues boards are
@@ -48,23 +49,20 @@ You can see the various boards (projects, in Github parlance) here: https://gith
 ## Join meetings & board review
 Also mentioned on the main how to contribute page, we host daily meetings every weekday at 10:00-10:30 EST (currently 15:00-15:30 BST, 16:00-16:30 CET), where you can come say hi, ask questions, or just listen to learn more about what's happening in the project.
 
-The meetings happen on Bluejeans: [here's the call link](https://bluejeans.com/384678066).
+The full Enarx calendar is available as a [Google Calendar](https://calendar.google.com/calendar/embed?src=leatqk15m1f34loatvatftkm48%40group.calendar.google.com&ctz=America%2FNew_York).
+
+The meetings happen on [Google Meet](https://meet.google.com/nmb-vpdw-cto). (They were previously on [Bluejeans](https://bluejeans.com/384678066). (You do not need a Google account to join.)
 
 To join these meetings, you can:
-- open [the link](https://bluejeans.com/384678066) in your browser
+- open [the link](https://meet.google.com/nmb-vpdw-cto) in your usual browser
   -and give access to microphone and camera, as you see fit
-- [download the Bluejeans desktop app](https://www.bluejeans.com/downloads)
-  -  then enter the meeting ID (384678066)
-- dial-in by phone, following the instructions provided by Blujeans (browser or
-  app).
-  - Please only do so if you have no other way of joining or if you Internet
-connectivity is too bad to join using the above two methods.
+- download the Google Meet mobile app([Android](https://play.google.com/store/apps/details?id=com.google.android.apps.meetings&hl=en_US), [iOS](https://apps.apple.com/us/app/google-meet/id1013231476)
+  -  then enter the meeting ID (nmb-vpdw-cto)
+- dial-in by phone, following the instructions provided by Google meet
 
-If you'd like to test your setup before joining the meeting, you can use the
-self-test room: https://bluejeans.com/111
 
 ### In-meeting tips:
-- when someone's screen is being presented, you can click the 1:1 button at the middle bottom of the Bluejeans screen to switch from "fit to screen" to "original ratio" and see more details, if need be
+- when someone's screen is being presented, you can click layout button at the bottom right of the interface to switch layouts and get more in your screen.
 
 ## Anything else?
 That's it! At this point, you should have everything you need to start contributing. If you feel anything is missing here, please let us know.
