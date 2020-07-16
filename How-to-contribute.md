@@ -32,9 +32,9 @@ You can find us here: [enarx.rocket.chat](https://enarx.rocket.chat)
 
 ### Meetings
 
-We have **daily stand-up meetings** every weekday at 10:00-10:30 EST (currently 15:00-15:30 BST / 16:00-16:30 CET), using Bluejeans: [here's the call link](https://bluejeans.com/384678066).
+We have **daily stand-up meetings** every weekday at 10:00-10:30 EST (currently 15:00-15:30 BST / 16:00-16:30 CET), using [Google Meet](https://meet.google.com/nmb-vpdw-cto).
 
-There is also a monthly design meeting, every third Monday of the month, 11:00-13:00 EST (currently 16:00-18:00 BST / 17:00-19:00 CET), in the same Bluejeans room.
+The full Enarx calendar is available as a [Google Calendar](https://calendar.google.com/calendar/embed?src=leatqk15m1f34loatvatftkm48%40group.calendar.google.com&ctz=America%2FNew_York).
 
 Like everything else Enarx, these meetings are fully public, and you are more than welcome to join us. If you're a new attendee, please introduce yourself! We promise we won't bite. :slightly_smiling_face: We'll also be happy to answer any questions you may have or engage in any discussions you want to bring up about the project.
 
@@ -51,7 +51,7 @@ We discuss a different board each day of the week:
 - Thursday: [WebAssembly](https://github.com/enarx/enarx/projects/8)
 - Friday: [SGX](https://github.com/enarx/enarx/projects/3)
 
-Note: there is also an outreach meeting, on Fridays. Info on the [outreach](https://github.com/enarx/enarx/wiki/How-to-contribute-outreach) page.
+Note: there is also an outreach meeting, on Tuesdays. Info on the [outreach](https://github.com/enarx/enarx/wiki/How-to-contribute-outreach) page.
 
 ## How to contribute, in various ways
 There are multiple ways you can contribute to the Enarx project.
