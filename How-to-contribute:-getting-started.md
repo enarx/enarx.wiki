@@ -56,8 +56,8 @@ The meetings happen on [Google Meet](https://meet.google.com/nmb-vpdw-cto). (The
 To join these meetings, you can:
 - open [the link](https://meet.google.com/nmb-vpdw-cto) in your usual browser
   -and give access to microphone and camera, as you see fit
-- download the Google Meet mobile app([Android](https://play.google.com/store/apps/details?id=com.google.android.apps.meetings&hl=en_US), [iOS](https://apps.apple.com/us/app/google-meet/id1013231476)
-  -  then enter the meeting ID (nmb-vpdw-cto)
+- download the Google Meet mobile app ([Android](https://play.google.com/store/apps/details?id=com.google.android.apps.meetings&hl=en_US), [iOS](https://apps.apple.com/us/app/google-meet/id1013231476))
+  -  then enter the meeting ID (`nmb-vpdw-cto`)
 - dial-in by phone, following the instructions provided by Google meet
 
 
