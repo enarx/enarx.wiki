@@ -1,4 +1,4 @@
-# How to contribtute: outreach
+# How to contribute: outreach
 
 Enarx has a strong need for public representation and outreach.
 
@@ -15,8 +15,10 @@ Here are some of the avenues we use:
 - exposition hall booths at conferences
 - social media
 
-The outreach team meets every Friday at 10:30 EDT / 15:30 BST / 16:30 CET in
-the Bluejeans room: https://bluejeans.com/384678066
+The outreach team meets every Tuesday at 10:30 EDT / 15:30 BST / 16:30 CET in
+the Google Meet room: https://meet.google.com/nmb-vpdw-cto
+
+A Google account is not needed to join the meeting.
 
 Please join us!
 
