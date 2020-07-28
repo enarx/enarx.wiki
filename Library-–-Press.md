@@ -14,6 +14,9 @@ This page contains material that might help you get a deeper understanding of wh
 - [In-depth presentation of Enarx](https://github.com/enarx/enarx/wiki/In-depth-Project-Presentation-(slides))
 
 ## Videos
+
+[Enarx Youtube channel](https://www.youtube.com/channel/UCteWrNEMJfpbBUEKaqdNoBA/), with videos to [learn more about Enarx](https://www.youtube.com/watch?v=XMKjyNVbEK4&list=PL8iKOMwdDNY1_6FnBGg5_DikPWjRJkxds) and [presentations given at various conferences](https://www.youtube.com/watch?v=5wrQSe-IdMI&list=PL8iKOMwdDNY0yGTOzldlIY3G0BBlHkQZD).
+
 ### 2020
 - [Community Central: Enarx - Secured, Attested Execution on any Cloud](https://www.youtube.com/watch?v=5wrQSe-IdMI), with Mike Bursell and Nathaniel McCallum
 - [Running Sensitive Workloads on Untrusted Hosts: Project Enarx](https://www.youtube.com/watch?v=AQD5enwA6aM), RSA 2020 presentation, with Mike Bursell
@@ -21,6 +24,10 @@ This page contains material that might help you get a deeper understanding of wh
 ### 2019
 - [Mike explaining Enarx in a nutshell](https://www.youtube.com/watch?v=OWpoPBfyVFU)
 - [Enarx - Attested, Secured Execution with AMD’s SEV](https://www.youtube.com/watch?v=0-ISmJNxGiY), with Nathaniel McCallum & AMD's David Kaplan
+
+## Podcasts
+- [The Dave and Gunnar Show - Trust Issues](https://dgshow.org/201)
+  > This week Dave talks with Mike Bursell about how he handles his trust issues with Enarx
 
 # Press
 
