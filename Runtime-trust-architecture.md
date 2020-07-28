@@ -14,6 +14,8 @@ Note: Enarx does not use a TPM as part of its trust architecture.  See [Is Enarx
 
 In this discussion, the party doing the trusting (the "trustor") is the tenant, or client: the entity wishing to execute a workload, referred to in this architecture as the "application".  A fundamental principle of the Enarx project is that the client does *not* trust the host, its owner or operator.  Although the host's owner (or the host's operator) may have trust requirements, these are not addressed in this discussion.
 
+## Components and associated trust domains
+
 ### CPU
 **Status:** Trusted :green_heart: 
 
@@ -49,5 +51,6 @@ The [WASI](https://wasi.dev/) layer is provided by Enarx, and is an interface fo
 
 The application layer is the workload provided by the client to run within the Enarx Keep.  It is not provided by Enarx, but is considered trusted by the client as it was provided by them.
 
+## Diagram of Enarx components
 Here is another view of the detail of Enarx components:  
 ![Enarx component details image](https://github.com/enarx/enarx.github.io/blob/master/assets/images/enarx-component-detail.png)
