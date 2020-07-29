@@ -43,6 +43,11 @@ No.  Enarx uses TEEs for generic computation, rather than using the capabilities
 ### Will Enarx support RT (realtime) execution?
 There are currently no plans for Enarx to support RT execution.  The architecture of TEEs means that it would be difficult to make the sorts of guarantees about timely execution that RT applications require, and doing this on top of another operating system (Linux, the host) is not considered feasible at this time.
 
+### Will Enarx offer protection against side-channel attacks?
+The short answer is yes, where possible.  
+To expand on this, first of all this is only a goal for now, as we won't be focusing our efforts on it immediately given we are still working on core functionality.
+Secondly, it is likely to be impossible to mitigate all side-channel attacks, but we certainly will attempt to do so where possible, as part of our aim to make Enarx Keeps as secure as possible.
+
 ### How can I contribute?
 There's not much here yet, and we're working on that.  You can find information on how to get started over at [How to contribute](https://github.com/enarx/enarx/wiki/How-to-contribute).
 
