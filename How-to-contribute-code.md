@@ -100,6 +100,13 @@ With the Rust toolchain installed, add the required target platform like so:
 ```bash
 $ rustup target add x86_64-unknown-linux-musl
 ```
+For Ubuntu, we must also install Rust Nightly as below:
+```bash
+$ rustup toolchain install nightly-x86_64-unknown-linux-gnu
+```
+```bash
+$ rustup toolchain install nightly
+```
  
 ##### cargo-make
  
