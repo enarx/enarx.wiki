@@ -125,6 +125,7 @@ The Enarx project makes heavy use of `cargo-make` to build and test code. We tur
 Note that we are assuming the following commands are ran from the root of the Enarx repository, however, many of these will also work if you're in a crate directory (such as `build` or `test`).
 
 Before running `cargo-make`, we must ensure **make** and **perl** are installed, otherwise openssl will fail to build.
+For Ubuntu, we must also ensure **pkg-config** are installed, otherwise openssl will fail to build.
 
 * `cargo make ci-flow`: run the entire continuous integration (CI) suite tests locally on your machine. We encourage you to run this before opening a PR as it will likely provide you feedback faster than our CI machines and save you the trouble of having to force push.
 
