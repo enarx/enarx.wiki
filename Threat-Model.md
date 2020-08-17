@@ -16,7 +16,7 @@ In short visual form:
 
 ## Threat model detailed
 
-Enarx takes as its core principle the exchange of computing resources by two parties that do not trust each another. Party A ("the Host") wants to offer computing resources to Party B ("the Guest") for some economic consideration. This consideration may be monetary. However, it may also be that the Host derives sufficient value from the Guest's software service to bypass further economic exchange.
+Enarx takes as its core principle the exchange of computing resources by two parties that do not trust each other. Party A ("the Host") wants to offer computing resources to Party B ("the Guest") for some economic consideration. This consideration may be monetary. However, it may also be that the Host derives sufficient value from the Guest's software service to bypass further economic exchange.
 
 ### The Host does not trust the Guest
 
