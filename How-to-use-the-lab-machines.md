@@ -50,7 +50,7 @@ ssh my-github-username@rome.sev.lab.enarx.dev
 
 To request installation of software, please file a PR adding the package to the `enarx.ks`
 
-## Using the machines
+### Installing Rust
 
 Given Enarx is written in Rust, you will want to install Rust and Cargo, its package manager.
 
