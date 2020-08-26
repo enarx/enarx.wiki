@@ -42,16 +42,9 @@ Fore more technical help on how to join these meetings, please go to our [gettin
 
 
 #### Meeting structure and focus
-Our usual routine is to have a quick round-the-horn discussion of the team's daily activities, followed by project board review.
+Our usual routine is to go through any new issues that have been opened since the last meeting (triage) then have a quick round-the-horn discussion of the team's daily activities. Newcomers are very welcome, if you have any questions don't hesitate to join.
 
-We discuss a different board each day of the week:
-- Monday: [Infrastructure](https://github.com/enarx/enarx/projects/6)
-- Tuesday: [SEV](https://github.com/enarx/enarx/projects/4) / kernel
-- Wednesday: Triage, [conferences](https://github.com/enarx/enarx/projects/1), and questions
-- Thursday: [WebAssembly](https://github.com/enarx/enarx/projects/8)
-- Friday: [SGX](https://github.com/enarx/enarx/projects/3)
-
-Note: there is also an outreach meeting, on Tuesdays. Info on the [outreach](https://github.com/enarx/enarx/wiki/How-to-contribute-outreach) page.
+There is also an outreach meeting, on Tuesdays. Info on the [outreach](https://github.com/enarx/enarx/wiki/How-to-contribute-outreach) page.
 
 ## How to contribute, in various ways
 There are multiple ways you can contribute to the Enarx project.
