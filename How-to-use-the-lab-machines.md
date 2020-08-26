@@ -54,4 +54,4 @@ To request installation of software, please file a PR adding the package to the 
 
 Given Enarx is written in Rust, you will want to install Rust and Cargo, its package manager.
 
-To do so, follow the instructions in [How to contribute code · enarx/enarx Wiki · GitHub](https://github.com/enarx/enarx/wiki/How-to-contribute-code#rust) and install Rust to your home directory via rustup.rs.
+To do so, follow the instructions in [How to contribute code](https://github.com/enarx/enarx/wiki/How-to-contribute-code#rust) and install Rust to your home directory via rustup.rs.
