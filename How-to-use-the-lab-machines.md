@@ -55,3 +55,8 @@ To request installation of software, please file a PR adding the package to the 
 Given Enarx is written in Rust, you will want to install Rust and Cargo, its package manager.
 
 To do so, follow the instructions in [How to contribute code](https://github.com/enarx/enarx/wiki/How-to-contribute-code#rust) and install Rust to your home directory via rustup.rs.
+
+### Maintaining long-running sessions
+
+The lab machines have `tmux` installed, which will enable you to leave things running (such as compilation jobs).  
+If you are new to tmux, this [crash course](https://thoughtbot.com/blog/a-tmux-crash-course) and [detailed walkthrough](https://thevaluable.dev/tmux-boost-productivity-terminal/) of a possible Tmux workflow may come in handy.
