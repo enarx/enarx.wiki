@@ -18,6 +18,18 @@ first issue](https://github.com/enarx/enarx/issues?q=is%3Aissue+is%3Aopen+label%
 To get a better understanding of how we track issues and bugs, we recommend you
 also read the [How to contribute: bug
 reporting](https://github.com/enarx/enarx/wiki/How-to-contribute-bug-reporting) page.
+
+
+***
+1. [Code of Conduct](https://github.com/enarx/enarx/wiki/How-to-contribute-code/_edit#code-of-conduct)
+2. [Contributing code: general process](https://github.com/enarx/enarx/wiki/How-to-contribute-code/_edit#code)
+    1. [Coding Style](https://github.com/enarx/enarx/wiki/How-to-contribute-code/_edit#coding-style)
+    2. [Development Environment set up](https://github.com/enarx/enarx/wiki/How-to-contribute-code/_edit#enarx-development-environment-set-up)
+    3. [Enarx Lab machines](https://github.com/enarx/enarx/wiki/How-to-contribute-code/_edit#enarx-lab-machines)
+
+***
+
+
  
 ## Code of Conduct
 The Enarx project aims to be a welcoming and inclusive community, and to this
@@ -54,6 +66,8 @@ We adhere to upstream Rust coding style guidelines. For more information about t
  
 ### Enarx Development Environment set up
 These instructions are still a bit minimal, we will make them more complete in the near future.
+
+Note: we have some lab machines available. More information on how to access and use them on this [wiki page](https://github.com/enarx/enarx/wiki/How-to-use-the-lab-machines).
  
 #### Fedora, Red Hat Enterprise Linux (RHEL)
  
@@ -206,3 +220,5 @@ As the project keeps moving, the code base will change. Once changes have been m
 From then on, you can go on to making changes again on your working branch, committing them etc..
 
 
+### Enarx Lab machines
+We have some lab machines available. More information on how to access and use them on this [wiki page](https://github.com/enarx/enarx/wiki/How-to-use-the-lab-machines).
