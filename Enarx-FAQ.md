@@ -49,7 +49,7 @@ To expand on this, first of all this is only a goal for now, as we won't be focu
 Secondly, it is likely to be impossible to mitigate all side-channel attacks, but we certainly will attempt to do so where possible, as part of our aim to make Enarx Keeps as secure as possible.
 
 ### How can I contribute?
-There's not much here yet, and we're working on that.  You can find information on how to get started over at [How to contribute](https://github.com/enarx/enarx/wiki/How-to-contribute).
+You can find information on how to get started over at [How to contribute](https://github.com/enarx/enarx/wiki/How-to-contribute).
 
 ### Does Red Hat own Enarx?
 No single company or organisation "owns" Enarx.  It's open source software.   Copyright on code is owned by whoever contributes it to the project.  For more information, try [this definition](https://opensource.com/resources/what-open-source) from [Opensource.com](https://opensource.com) or our [license page](https://github.com/enarx/enarx/blob/master/LICENSE) (spoiler: it's Apache 2.0).
