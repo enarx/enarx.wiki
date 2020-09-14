@@ -13,7 +13,7 @@ We are on [Rocket Chat](https://chat.enarx.dev), come talk with us!
 
 **Meetings**
 
-We have daily stand-up meetings at 10:00-10:30 EST (currently 14:00-14:30 GMT, 15:00-15:30 CET), using [Google Meet](https://meet.google.com/nmb-vpdw-cto)
+We have daily stand-up meetings at 10:00-10:30 EST (currently 14:00-14:30 GMT, 15:00-15:30 BST, 16:00-16:30 CET), using [Google Meet](https://meet.google.com/nmb-vpdw-cto)
 
 Everybody is welcome, please join! :slightly_smiling_face: ([More information about the meetings](https://github.com/enarx/enarx/wiki/How-to-contribute))
 
@@ -22,7 +22,9 @@ Everybody is welcome, please join! :slightly_smiling_face: ([More information ab
 Enarx adheres to the Contributor Covenant code of conduct, which you can read 
 [here](https://github.com/enarx/.github/blob/master/CODE_OF_CONDUCT.md).
 
-***
+--- 
+
+Some wiki pages of interest:
 * Architectural
   * [Components](https://github.com/enarx/enarx/wiki/Enarx-components)
   * [SEV architectural](https://github.com/enarx/enarx/wiki/SEV-architectural)
