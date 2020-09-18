@@ -60,7 +60,7 @@ With this general plan in mind, there are a few more recommendations you should 
  
 We are always willing to discuss ways to improve this set of guidelines, if for any reason you feel they aren't working.
 
-## Developer Certificate of Origin
+### Developer Certificate of Origin
 Enarx uses the Developer Certificate of Origin (DCO) to help check that 
 contributors are allowed to make a contribution and that as an open source 
 project, Enarx has the right to distribute them under its license (Apache 
@@ -99,7 +99,6 @@ Note: we have some lab machines available. More information on how to access and
 ```bash
 # dnf install musl-devel musl-libc-static musl-gcc musl-clang  
 ```
-
 
 
 #### Debian, Ubuntu
