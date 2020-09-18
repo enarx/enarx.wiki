@@ -21,12 +21,12 @@ reporting](https://github.com/enarx/enarx/wiki/How-to-contribute-bug-reporting) 
 
 
 ***
-1. [Code of Conduct](https://github.com/enarx/enarx/wiki/How-to-contribute-code/_edit#code-of-conduct)
-2. [Contributing code: general process](https://github.com/enarx/enarx/wiki/How-to-contribute-code/_edit#code)
-    1. [Coding Style](https://github.com/enarx/enarx/wiki/How-to-contribute-code/_edit#coding-style)
-    2. [Development Environment set up](https://github.com/enarx/enarx/wiki/How-to-contribute-code/_edit#enarx-development-environment-set-up)
-    3. [Enarx Lab machines](https://github.com/enarx/enarx/wiki/How-to-contribute-code/_edit#enarx-lab-machines)
-
+1. [Code of Conduct](https://github.com/enarx/enarx/wiki/How-to-contribute-code#code-of-conduct)
+2. [Contributing code: general process](https://github.com/enarx/enarx/wiki/How-to-contribute-code#code)
+    1. [Developer Certificate of Origin](https://github.com/enarx/enarx/wiki/How-to-contribute-code#developer-certificate-of-origin)
+    2. [Coding Style](https://github.com/enarx/enarx/wiki/How-to-contribute-code#coding-style)
+    3. [Development Environment set up](https://github.com/enarx/enarx/wiki/How-to-contribute-code#enarx-development-environment-set-up)
+    4. [Enarx Lab machines](https://github.com/enarx/enarx/wiki/How-to-contribute-code#enarx-lab-machines)
 ***
 
 
@@ -59,7 +59,19 @@ With this general plan in mind, there are a few more recommendations you should 
 6. listen to [Mark](https://github.com/mbestavros), who will be hassling you if the above doesn't happen.
  
 We are always willing to discuss ways to improve this set of guidelines, if for any reason you feel they aren't working.
- 
+
+## Developer Certificate of Origin
+Enarx uses the Developer Certificate of Origin (DCO) to help check that 
+contributors are allowed to make a contribution and that as an open source 
+project, Enarx has the right to distribute them under its license (Apache 
+Licence 2.0).
+
+In practice, this means code committed to the project must be signed-off, using
+`git commit -s`, which will result in a commit message ending in something like:
+> Signed-off by Nathaniel McCallum <npmcallum@redhat.com>
+
+You can read the text of the DCO on the [DCO's website](https://developercertificate.org/). (We also host [a copy](https://github.com/enarx/.github/blob/master/DEVELOPER_CERTIFICATE_OF_ORIGIN.md) of the text in one of our repos.)
+  
  
 ### Coding style
 We adhere to upstream Rust coding style guidelines. For more information about the Enarx coding style, please refer to our [documentation on this subject](https://github.com/enarx/enarx/wiki/Coding-style).
