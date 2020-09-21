@@ -190,8 +190,8 @@ Then add it to your Github profile.
   * `git checkout -b <your_working_branch>`
 * Make your changes, then add the changed files to the staging area:
   * `git add <file>` (or `git add -a` to take into account all modified files, including deletions)
-* Commit your changes:
-  * `git commit -m "commit message here"`
+* Commit your changes (the "-s" is to sign-off your commits, cf. [DCO section](https://github.com/enarx/enarx/wiki/How-to-contribute-code#developer-certificate-of-origin))
+  * `git commit -s -m "commit message here"`
 * Push your changes:
   * `git push`
 * If this is your first commit on your new branch, you will need to create the new branch remotely before pushing to it. This can all be done in one command with: `git push --set-upstream origin <your-branch-name>`. Git should suggest this as a command when a regular push fails.
