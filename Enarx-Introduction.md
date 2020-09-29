@@ -8,8 +8,8 @@ Enarx is an application deployment system enabling applications to run within Tr
 
 For press and business questions please contact: [Mike Bursell](mbursell@redhat.com).
 
-Enarx is a sandbox project in the [Confidential Computing Consortium](https://confidentialcomputing.io/).
-It was accepted as one of the founding projects on 2019-10-31.
+Enarx is a sandbox project in the [Confidential Computing Consortium](https://confidentialcomputing.io/).  
+It was accepted as one of the consortium's founding projects on 2019-10-31.
 
 ### Use cases and applications
 If you have sensitive data, or you're running sensitive workloads on your premises or in the cloud, then Enarx can help you maintain their confidentiality.  Sectors include: banking & finance; government & public sector; telecommunications; Internet of Things (IoT); health (e.g. HIPAA); customer data (e.g. GDPR); sensitive enterprise functions; defence; Human Rights NGOs.
