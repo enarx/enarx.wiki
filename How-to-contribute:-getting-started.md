@@ -16,7 +16,7 @@ If you'd like to be able to make experiments in using Markdown on github, you ca
 You'll have to fork the Enarx git repository first, a step which is covered in the wiki article on [how to contribute code](https://github.com/enarx/enarx/wiki/How-to-contribute-code#on-the-github-side). (You can also follow other guides online on how to fork a Github repo to your own account, such as step 2 on [this guide](https://www.dataschool.io/how-to-contribute-on-github/).)
 
 
-### About wrapping text
+#### About wrapping text
 It is common practice to "wrap" text at a certain number of characters, that is, make each line no more than a certain number of characters. In the Enarx project, we wrap text at 80 characters.
 
 How to configure your text editor or [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment) to to do so will vary. However, you can always use the following command to show a wrapped version of your text at 80 characters, provided you are using a UNIX-based system (Linux, BSD, macOS):  
@@ -51,7 +51,7 @@ Also mentioned on the main how to contribute page, we host daily meetings every 
 
 The full Enarx calendar is available as a [Google Calendar](https://calendar.google.com/calendar/embed?src=leatqk15m1f34loatvatftkm48%40group.calendar.google.com&ctz=America%2FNew_York).
 
-The meetings happen on [Google Meet](https://meet.google.com/nmb-vpdw-cto). (They were previously on [Bluejeans](https://bluejeans.com/384678066). (You do not need a Google account to join.)
+The meetings happen on [Google Meet](https://meet.google.com/nmb-vpdw-cto). (You do not need a Google account to join.)
 
 To join these meetings, you can:
 - open [the link](https://meet.google.com/nmb-vpdw-cto) in your usual browser
