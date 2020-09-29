@@ -1,11 +1,15 @@
 # What is Enarx?
-Enarx is an application deployment system enabling applications to run within Trusted Execution Environments (TEEs) without rewriting for particular platforms or SDKs. It handles attestation and delivery into a run-time “Keep” based on WebAssembly, offering developers a wide range of language choices for implementation. Enarx is CPU-architecture independent, enabling the same application code to be deployed across multiple targets, abstracting issues such as cross-compilation and differing attestation mechanisms between hardware vendors. Work is currently underway on AMD SEV and Intel SGX.
 
 We've known for a long time that we need encryption for data at rest and in transit: Enarx helps you do encryption for data in use.
 
+Enarx is an application deployment system enabling applications to run within Trusted Execution Environments (TEEs) without rewriting for particular platforms or SDKs. It handles attestation and delivery into a run-time “Keep” based on WebAssembly, offering developers a wide range of language choices for implementation. Enarx is CPU-architecture independent, enabling the same application code to be deployed across multiple targets, abstracting issues such as cross-compilation and differing attestation mechanisms between hardware vendors. Work is currently underway on AMD SEV and Intel SGX.
+
+
+
 For press and business questions please contact: [Mike Bursell](mbursell@redhat.com).
 
-Enarx was accepted as a sandbox project in the [Confidential Computing Consortium](https://confidentialcomputing.io/) on 2019-10-31.
+Enarx is a sandbox project in the [Confidential Computing Consortium](https://confidentialcomputing.io/).
+It was accepted as one of the founding projects on 2019-10-31.
 
 ### Use cases and applications
 If you have sensitive data, or you're running sensitive workloads on your premises or in the cloud, then Enarx can help you maintain their confidentiality.  Sectors include: banking & finance; government & public sector; telecommunications; Internet of Things (IoT); health (e.g. HIPAA); customer data (e.g. GDPR); sensitive enterprise functions; defence; Human Rights NGOs.
