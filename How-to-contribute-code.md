@@ -11,7 +11,7 @@ work, from WebAssembly to building and maintaining our infrastructure and automa
 integration and testing (CI/CD), and more, so please don't hesitate to try your
 hand at any of these or to come and talk to us.
  
-You will find good first issues to work on in our issue tracker, labeled "[good
+You will find good first issues to work on in our issue tracker, labelled "[good
 first issue](https://github.com/enarx/enarx/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)".
  
 #### Note on issue and bug tracking
@@ -22,11 +22,12 @@ reporting](https://github.com/enarx/enarx/wiki/How-to-contribute-bug-reporting) 
 
 ***
 1. [Code of Conduct](https://github.com/enarx/enarx/wiki/How-to-contribute-code#code-of-conduct)
-2. [Contributing code: general process](https://github.com/enarx/enarx/wiki/How-to-contribute-code#code)
+1. [Contributing code: general process](https://github.com/enarx/enarx/wiki/How-to-contribute-code#code)
+    1. [First Steps](https://github.com/enarx/enarx/wiki/How-to-contribute-code#first-steps)
     1. [Developer Certificate of Origin](https://github.com/enarx/enarx/wiki/How-to-contribute-code#developer-certificate-of-origin)
-    2. [Coding Style](https://github.com/enarx/enarx/wiki/How-to-contribute-code#coding-style)
-    3. [Development Environment set up](https://github.com/enarx/enarx/wiki/How-to-contribute-code#enarx-development-environment-set-up)
-    4. [Enarx Lab machines](https://github.com/enarx/enarx/wiki/How-to-contribute-code#enarx-lab-machines)
+    1. [Coding Style](https://github.com/enarx/enarx/wiki/How-to-contribute-code#coding-style)
+    1. [Development Environment set up](https://github.com/enarx/enarx/wiki/How-to-contribute-code#enarx-development-environment-set-up)
+    1. [Enarx Lab machines](https://github.com/enarx/enarx/wiki/How-to-contribute-code#enarx-lab-machines)
 ***
 
 
@@ -37,6 +38,20 @@ end adheres to and enforces the Contributor Covenant code of conduct. You can re
 [here](https://github.com/enarx/.github/blob/master/CODE_OF_CONDUCT.md).
  
 ## Code
+
+### First steps
+
+#### Using Rust and Git
+If you've never programmed in Rust, don't worry, we've all been here. It can be very challenging to ramp up on a project without first being familiar with the programming language it uses Furthermore, being familiar with version control software (Git) is a critical skill to have for collaborating with others.
+
+Here are some of our favourite resources for learning Git and Rust:
+
+* [The Book](https://doc.rust-lang.org/book/) & [other official resources](https://www.rust-lang.org/learn)
+* [Programming Rust](https://www.oreilly.com/library/view/programming-rust/9781491927274/) - This book is not free, but some of us like it very much.
+* [Pro Git 2nd Edition](https://git-scm.com/book/en/v2) - You can get very far with git by just reading Chapters 2, 3, and 5.
+* Once you've got the basics of Git, a good skill to develop is how to create atomic commits. These might also appear in search results as "logical commits".
+
+#### Methodology
 If you've never contributed code to an open source project, [this page](https://www.dataschool.io/how-to-contribute-on-github/) will walk you through the whole process and should be very helpful.
 
 Contributing code to the Enarx project follows this overall methodology:
