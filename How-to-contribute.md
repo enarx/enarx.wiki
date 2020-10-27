@@ -32,7 +32,7 @@ You can find us here: [chat.enarx.dev](https://chat.enarx.dev)
 
 ### Meetings
 
-We have **daily stand-up meetings** every weekday at 10:00-10:30 EST (currently 15:00-15:30 BST / 16:00-16:30 CET), using [Google Meet](https://meet.google.com/nmb-vpdw-cto).
+We have **daily stand-up meetings** every weekday at 10:00-10:30 EST (currently 14:00-14:30 BST / 15:00-15:30 CET), using [Google Meet](https://meet.google.com/nmb-vpdw-cto).
 
 The full Enarx calendar is available as a [Google Calendar](https://calendar.google.com/calendar/embed?src=leatqk15m1f34loatvatftkm48%40group.calendar.google.com&ctz=America%2FNew_York).
 
