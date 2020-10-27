@@ -32,9 +32,9 @@ You can find us here: [chat.enarx.dev](https://chat.enarx.dev)
 
 ### Meetings
 
-We have **daily stand-up meetings** every weekday at 10:00-10:30 EST (currently 14:00-14:30 BST / 15:00-15:30 CET), using [Google Meet](https://meet.google.com/nmb-vpdw-cto).
+We have **daily stand-up meetings** every weekday at 10:00-10:30 EST (currently 14:00-14:30 BST / 15:00-15:30 CET), using [Google Meet](https://meet.google.com/nmb-vpdw-cto). No account is needed to join.
 
-The full Enarx calendar is available as a [Google Calendar](https://calendar.google.com/calendar/embed?src=leatqk15m1f34loatvatftkm48%40group.calendar.google.com&ctz=America%2FNew_York).
+The full Enarx calendar is available as a [Google Calendar](https://calendar.google.com/calendar/embed?src=leatqk15m1f34loatvatftkm48%40group.calendar.google.com&ctz=America%2FNew_York). No account is needed to view.
 
 Like everything else Enarx, these meetings are fully public, and you are more than welcome to join us. If you're a new attendee, please introduce yourself! We promise we won't bite. :slightly_smiling_face: We'll also be happy to answer any questions you may have or engage in any discussions you want to bring up about the project.
 
