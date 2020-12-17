@@ -30,11 +30,11 @@
 #### Contributing & Development
 - [How to contribute](https://github.com/enarx/enarx/wiki/How-to-contribute)
   - [code](https://github.com/enarx/enarx/wiki/How-to-contribute-code)
+      - [PRs](https://github.com/enarx/enarx/wiki/How-to-contribute:-Pull-Request-process)
   - [bugs](https://github.com/enarx/enarx/wiki/How-to-contribute-bug-reporting)
   - [outreach](https://github.com/enarx/enarx/wiki/How-to-contribute-outreach)
   - [documentation](https://github.com/enarx/enarx/wiki/How-to-contribute-documentation)
   - [RFCs](https://github.com/enarx/enarx/wiki/How-to-contribute-RFC)
-  - [submit a PR](https://github.com/enarx/enarx/wiki/How-to-contribute:-Pull-Request-process)
 - [Developer resources](https://github.com/enarx/enarx/wiki/Developer-Resources)
 - [Coding style](https://github.com/enarx/enarx/wiki/Coding-Style)
 - [Reproducible builds and dev/testing environments](https://github.com/enarx/enarx/wiki/Reproducible-builds-and-testing-environments)
