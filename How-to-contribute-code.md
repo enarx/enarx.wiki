@@ -214,18 +214,7 @@ Then add it to your Github profile.
 With this, your code is visible in your personal repo on GitHub and can be shown to others, for instance.
  
 ### Contributing your code
-When you consider your code to be ready, you can make a request for that code to be reviewed and, if all goes well, merged into the main code base: a Pull Request (or PR).
- 
-On GitHub, go to your personal repo (the one you `git clone`d earlier) and find the branch you worked on. You can see your branches at: `https://github.com/<your_username>/<enarx_repo>/branches`.
- 
-You can then click on  "New pull request".
- 
-If your PR includes multiple commits, explain what you are trying to achieve, to give context to the reviewers.
-If your code fixes a specific issue, mentioning that issue (with \#issue_number) is helpful too. Doing so — by effectively saying something such as: "Fixes #123" — will close the corresponding issue when your PR is accepted. Make sure to properly link to the issue with the [correct keywords](https://help.github.com/en/enterprise/2.16/user/github/managing-your-work-on-github/closing-issues-using-keywords).
- 
-Once you are ready, click on "Create pull request".
- 
-You have just contributed code to the project, thanks!
+When you consider your code to be ready, you can make a request for that code to be reviewed and, if all goes well, merged into the main code base: a Pull Request (or PR). More info on the pull request process can be found [here](https://github.com/enarx/enarx/wiki/How-to-contribute:-Pull-Request-process).
  
 #### How often to commit, how often to make pull requests?
 Our recommendation is to commit incrementally, whether it works or not, and to push it to your *personal* repo.
