@@ -50,3 +50,16 @@ git rebase master
 Sometimes, there will be conflicts in the files, and that's okay. Resolve the conflict in each file, run `git add <file>` on each file, and then `git rebase --continue`.
 
 `git log` should now show your commit(s) on top of the latest commits from `upstream/master`.
+
+### Submit the pull request
+
+On GitHub, go to your personal repo (the one you `git clone`d earlier) and find the branch you worked on. You can see your branches at: `https://github.com/<your_username>/<enarx_repo>/branches`.
+ 
+You can then click on  "New pull request".
+ 
+If your PR includes multiple commits, explain what you are trying to achieve, to give context to the reviewers.
+If your code fixes a specific issue, mentioning that issue (with \#issue_number) is helpful too. Doing so — by effectively saying something such as: "Fixes #123" — will close the corresponding issue when your PR is accepted. Make sure to properly link to the issue with the [correct keywords](https://help.github.com/en/enterprise/2.16/user/github/managing-your-work-on-github/closing-issues-using-keywords).
+ 
+Once you are ready, click on "Create pull request".
+ 
+You have just contributed code to the project, thanks!
