@@ -34,9 +34,9 @@
   - [outreach](https://github.com/enarx/enarx/wiki/How-to-contribute-outreach)
   - [documentation](https://github.com/enarx/enarx/wiki/How-to-contribute-documentation)
   - [RFCs](https://github.com/enarx/enarx/wiki/How-to-contribute-RFC)
+  - [submit a PR](https://github.com/enarx/enarx/wiki/How-to-contribute:-Pull-Request-process)
 - [Developer resources](https://github.com/enarx/enarx/wiki/Developer-Resources)
 - [Coding style](https://github.com/enarx/enarx/wiki/Coding-Style)
-- [Enarx PR process](https://github.com/enarx/enarx/wiki/How-to-contribute:-Pull-Request-process)
 - [Reproducible builds and dev/testing environments](https://github.com/enarx/enarx/wiki/Reproducible-builds-and-testing-environments)
 
 #### In the Press, Library & Further Reading
