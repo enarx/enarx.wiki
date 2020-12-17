@@ -58,7 +58,7 @@ Contributing code to the Enarx project follows this overall methodology:
 1. fork the code to your account
 2. make improvements
 3. publish them to your account
-4. submit improvements using a Pull Request (PR)
+4. submit improvements using a [Pull Request](https://github.com/enarx/enarx/wiki/How-to-contribute:-Pull-Request-process) (PR)
    1. make changes as required
 5. repeat
  
@@ -69,7 +69,7 @@ With this general plan in mind, there are a few more recommendations you should 
 2. ensure that no single issue should take more than 1-2 days to complete.
    If you have an issue that will take more time, then break it down into separate issues, and link them (under the top issue if required).
 3. only have 1-3 issues assigned to you at any time.
-4. when you complete an issue, submit a PR. Mention that issue in the PR ("closes #123")
+4. when you complete an issue, [submit a PR](https://github.com/enarx/enarx/wiki/How-to-contribute:-Pull-Request-process). Mention that issue in the PR ("closes #123")
 5. review other folks' PRs.
 6. listen to [Mark](https://github.com/mbestavros), who will be hassling you if the above doesn't happen.
  
