@@ -36,7 +36,7 @@
   - [RFCs](https://github.com/enarx/enarx/wiki/How-to-contribute-RFC)
 - [Developer resources](https://github.com/enarx/enarx/wiki/Developer-Resources)
 - [Coding style](https://github.com/enarx/enarx/wiki/Coding-Style)
-- [Enarx PR process](https://github.com/enarx/enarx/wiki/Enarx-PR-process)
+- [Enarx PR process](https://github.com/enarx/enarx/wiki/How-to-contribute:-Pull-Request-process)
 - [Reproducible builds and dev/testing environments](https://github.com/enarx/enarx/wiki/Reproducible-builds-and-testing-environments)
 
 #### In the Press, Library & Further Reading
