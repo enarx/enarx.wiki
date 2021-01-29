@@ -19,7 +19,7 @@ We are happy to answer as best we can any question you have about Enarx.
 
 There are three ways you can ask questions:
 - using the chat (see the Communicating section below)
-- during one of the daily meetings (see the Meetings section below)
+- during one of the weekly meetings (see the Meetings section below)
 - using the issue tracker (see the [How to contribute: bug reporting](https://github.com/enarx/enarx/wiki/How-to-contribute-bug-reporting) page)
 
 Please use whatever method you are most comfortable with.
@@ -32,7 +32,7 @@ You can find us here: [chat.enarx.dev](https://chat.enarx.dev)
 
 ### Meetings
 
-We have **daily stand-up meetings** every weekday at 10:00-10:30 EST (currently 14:00-14:30 BST / 15:00-15:30 CET), using [Google Meet](https://meet.google.com/nmb-vpdw-cto). No account is needed to join.
+We have **weekly meetings on Tuesdays** at 10:00-10:30 EST (currently 15:00-15:30 GMT, 16:00-16:30 CET), using [Google Meet](https://meet.google.com/nmb-vpdw-cto) No account is needed to join.
 
 The full Enarx calendar is available as a [Google Calendar](https://calendar.google.com/calendar/embed?src=leatqk15m1f34loatvatftkm48%40group.calendar.google.com&ctz=America%2FNew_York). No account is needed to view.
 
@@ -44,7 +44,7 @@ Fore more technical help on how to join these meetings, please go to our [gettin
 #### Meeting structure and focus
 Our usual routine is to go through any new issues that have been opened since the last meeting (triage) then have a quick round-the-horn discussion of the team's daily activities. Newcomers are very welcome, if you have any questions don't hesitate to join.
 
-There is also an outreach meeting, on Tuesdays. Info on the [outreach](https://github.com/enarx/enarx/wiki/How-to-contribute-outreach) page.
+There is also an outreach meeting, also on Tuesdays. Info on the [outreach](https://github.com/enarx/enarx/wiki/How-to-contribute-outreach) page.
 
 ## How to contribute, in various ways
 There are multiple ways you can contribute to the Enarx project.
