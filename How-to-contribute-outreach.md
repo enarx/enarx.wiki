@@ -17,8 +17,10 @@ Here are some of the avenues we use:
 
 You can have a look at the [outreach issues](https://github.com/enarx/outreach/issues) to find something that needs to be done!
 
-The outreach team meets every Tuesday at 10:30 EDT / 14:30 BST / 15:30 CET in
+The outreach team meets every other Tuesday at 10:30 EDT / 14:30 BST / 15:30 CET in
 the Google Meet room: https://meet.google.com/nmb-vpdw-cto
+
+You can check [the Enarx Google calendar](https://calendar.google.com/calendar/embed?src=leatqk15m1f34loatvatftkm48%40group.calendar.google.com&ctz=America%2FNew_York) to see when the meeting is happening.
 
 A Google account is not needed to join the meeting.
 
