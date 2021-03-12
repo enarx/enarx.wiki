@@ -8,7 +8,7 @@ The idea here is to get you familiarised with the contribution process and the t
 If you are new to contributing, [Opensource.com's guide on how to contribute](https://opensource.guide/how-to-contribute/) is a good place to start.
 
 ## Learn how to use Markdown
-Enarx makes extensive use of Github functionality, which in turns relies on Markdown as a way to write and format text (both code and documents). If you are unfamiliar wit Markdown, you learn more about [mastering Markdown](https://guides.github.com/features/mastering-markdown/).
+Enarx makes extensive use of Github functionality, which in turns relies on Markdown as a way to write and format text (both code and documents). If you are unfamiliar with Markdown, you learn more about [mastering Markdown](https://guides.github.com/features/mastering-markdown/).
 
 ### Testing out Markdown in Github
 If you'd like to be able to make experiments in using Markdown on github, you can use the wiki in your personal fork of Enarx, such as:  
@@ -34,7 +34,7 @@ Note that you do not need to use your personal information to create an account 
 As mentioned on the main [how to contribute page](https://github.com/enarx/enarx/wiki/How-to-contribute), you can join the chat at [chat.enarx.dev](https://chat.enarx.dev) and come say hi, ask questions, or just read the conversation.
 
 ## Understand how "issues" work
-One of the Github functionalities with make heavy use of are "issues", which is a generic term to describe things we want to keep track of, bugs or improvement ideas.
+One of the Github functionalities we make heavy use of are "issues", which is a generic term to describe things we want to keep track of, bugs or improvement ideas.
 Github has several explainers on issues:
 - [Mastering issues](https://guides.github.com/features/issues/)
 - [About issues](https://help.github.com/en/github/managing-your-work-on-github/about-issues)
