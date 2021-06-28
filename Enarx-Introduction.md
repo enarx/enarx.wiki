@@ -6,7 +6,7 @@ Enarx is an application deployment system enabling applications to run within Tr
 
 
 
-For press and business questions please contact: [Mike Bursell](mbursell@redhat.com).
+For press and business questions please contact: [Mike Bursell](mailto:mbursell@redhat.com).
 
 Enarx is a sandbox project in the [Confidential Computing Consortium](https://confidentialcomputing.io/).  
 It was accepted as one of the consortium's founding projects on 2019-10-31.
