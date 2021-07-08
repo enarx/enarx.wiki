@@ -19,7 +19,7 @@ We are on [Rocket Chat](https://chat.enarx.dev), come talk with us!
 
 ## Meetings
 
-We have weekly [meetings](https://github.com/enarx/enarx/wiki/How-to-contribute) on Tuesdays at 10:00-10:30 EST (currently 15:00-15:30 GMT, 16:00-16:30 CET), using [Google Meet](https://meet.google.com/nmb-vpdw-cto)
+We have daily [meetings](https://github.com/enarx/enarx/wiki/How-to-contribute) at 10:00-10:30 EST (currently 15:00-15:30 GMT, 16:00-16:30 CET), using [Jitsi Meet](https://meet.jit.si/EnarxDaily).
 
 Everybody is welcome, please join! :slightly_smiling_face:
 
