@@ -32,7 +32,7 @@ You can find us here: [chat.enarx.dev](https://chat.enarx.dev)
 
 ### Meetings
 
-We have **weekly meetings on Tuesdays** at 10:00-10:30 EST (currently 15:00-15:30 GMT, 16:00-16:30 CET), using [Google Meet](https://meet.google.com/nmb-vpdw-cto) No account is needed to join.
+We have **daily meetings** at 10:00-10:30 EST (currently 15:00-15:30 GMT, 16:00-16:30 CET), using [Jitsi](https://meet.jit.si/EnarxDaily). No account is needed to join.
 
 The full Enarx calendar is available as a [Google Calendar](https://calendar.google.com/calendar/embed?src=leatqk15m1f34loatvatftkm48%40group.calendar.google.com&ctz=America%2FNew_York). No account is needed to view.
 
