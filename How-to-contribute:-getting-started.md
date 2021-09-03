@@ -26,7 +26,7 @@ To directly save that output to a new file:
 `fold -w 80 -s my_text_file.txt > my_text_file_wrapped.txt`
 
 ## Create a Github account
-To contribute to Enarx, you will need a Github account to be able to open issues (see below), [contribute code](https://github.com/enarx/enarx/wiki/How-to-contribute-code) or help [improve the documentation](https://github.com/enarx/enarx/wiki/How-to-contribute-documentation). You can do so [here](https://github.com/join).
+To contribute to Enarx, you will need a Github account to be able to open issues (see below), [contribute code](https://github.com/enarx/enarx/wiki/How-to-contribute-code) or help [improve the documentation](https://github.com/enarx/enarx/wiki/How-to-contribute-documentation). You can create one [here](https://github.com/join).
 
 Note that you do not need to use your personal information to create an account if you don't feel comfortable using your real name, for instance. Friendly reminder however that the [Code of Conduct](https://github.com/enarx/.github/blob/master/CODE_OF_CONDUCT.md) still applies, of course.
 
@@ -51,18 +51,18 @@ Also mentioned on the main how to contribute page, we host regular meetings wher
 
 The full Enarx calendar is available as a [Google Calendar](https://calendar.google.com/calendar/embed?src=leatqk15m1f34loatvatftkm48%40group.calendar.google.com&ctz=America%2FNew_York).
 
-The meetings happen on [Google Meet](https://meet.google.com/nmb-vpdw-cto). (You do not need a Google account to join.)
+The meetings happen on [Jitsi Meet](https://meet.jit.si/EnarxDaily). (You do not need any account to join.)
 
 To join these meetings, you can:
-- open [the link](https://meet.google.com/nmb-vpdw-cto) in your usual browser
+- open [the link](https://meet.jit.si/EnarxDaily) in your usual browser
   -and give access to microphone and camera, as you see fit
-- download the Google Meet mobile app ([Android](https://play.google.com/store/apps/details?id=com.google.android.apps.meetings&hl=en_US), [iOS](https://apps.apple.com/us/app/google-meet/id1013231476))
-  -  then enter the meeting ID (`nmb-vpdw-cto`)
-- dial-in by phone, following the instructions provided by Google meet
+- download the Jitsi Meet mobile app (Android: [Google Play](https://play.google.com/store/apps/details?id=org.jitsi.meet) or [F-Droid](https://f-droid.org/en/packages/org.jitsi.meet/), [iOS](https://apps.apple.com/us/app/jitsi-meet/id1165103905)
+  -  then enter the meeting ID (`EnarxDaily`)
+- dial-in by phone: +1.512.647.1431,,3117518640# or [visit this link](https://meet.jit.si/static/dialInInfo.html?room=EnarxDaily) to see more numbers.
 
 
 ### In-meeting tips:
-- when someone's screen is being presented, you can click layout button at the bottom right of the interface to switch layouts and get more in your screen.
+- when someone's screen is being presented, you can click layout button at the bottom of the interface to switch layouts and get more in your screen (the four squares titled "Toggle tile view").
 
 ## Anything else?
 That's it! At this point, you should have everything you need to start contributing. If you feel anything is missing here, please let us know.
