@@ -13,17 +13,34 @@ This page contains material that might help you get a deeper understanding of wh
 ## Presentations
 - [In-depth presentation of Enarx](https://github.com/enarx/enarx/wiki/In-depth-Project-Presentation-(slides))
 
-## Videos
+## Conferences/Videos
 
 [Enarx Youtube channel](https://www.youtube.com/channel/UCteWrNEMJfpbBUEKaqdNoBA/), with videos to [learn more about Enarx](https://www.youtube.com/watch?v=XMKjyNVbEK4&list=PL8iKOMwdDNY1_6FnBGg5_DikPWjRJkxds) and [presentations given at various conferences](https://www.youtube.com/watch?v=5wrQSe-IdMI&list=PL8iKOMwdDNY0yGTOzldlIY3G0BBlHkQZD).
 
+
+### 2021
+- [Confidential Compute, what’s it all about? - Linaro Connect 2021](https://connect.linaro.org/resources/armcca/confidential-compute-panel-discussion/)
+- [What is Confidential Computing and Why Should I Care? - SNIA 2021](https://www.youtube.com/watch?v=HnLfKUI0_Y4)
+- [Confidential Computing Across Multiple Clouds and Platforms: Project Enarx - RSA Conference 2021](https://www.youtube.com/watch?v=ajYWSAwIyPs)
+- [Enarx: Protection for data in use - Open Confidential Computing Conference (OC3) 2021](https://www.youtube.com/watch?v=OBme8CuIY5c)
+- [Rust, WebAssembly and open source - FOSDEM 2021](https://fosdem.org/2021/schedule/event/tee_enarx/)
+- [A Technical Introduction to Enarx - Confidential Computing Consortium](https://www.youtube.com/watch?v=Ku9h1i4tCyQ)
+
 ### 2020
-- [Community Central: Enarx - Secured, Attested Execution on any Cloud](https://www.youtube.com/watch?v=5wrQSe-IdMI), with Mike Bursell and Nathaniel McCallum
-- [Running Sensitive Workloads on Untrusted Hosts: Project Enarx](https://www.youtube.com/watch?v=AQD5enwA6aM), RSA 2020 presentation, with Mike Bursell
-- [Enarx - secured, attested execution on any cloud - DevConf.CZ 2020](https://www.youtube.com/watch?v=0MPCT2ocFIo), with [Ben Fischer](https://twitter.com/fischsec)
+
+* [Better security for Cloud, IoT, and the Edge: Enarx - DevConf US 2020](https://www.youtube.com/watch?v=HCIGHggXcW8)
+* [Better security for Cloud, IoT, and the Edge: Enarx - DevConf 2020](https://www.youtube.com/watch?v=y_eDNTIkBBE)
+* [Enarx - secured, attested execution on any cloud - Pass the SALT](https://passthesalt.ubicast.tv/videos/2020-enarx-secured-attested-execution-on-any-cloud/)
+* [Running Sensitive Workloads on Untrusted Hosts: Project Enarx - Embedded Linux Conference North America 2020](https://www.youtube.com/watch?v=z8KZwBw4aLk)
+* [Enarx - Secured, Attested Execution on any Cloud - Red Hat Community Central](https://www.youtube.com/watch?v=5wrQSe-IdMI)
+* [Running Sensitive Workloads on Untrusted Hosts: Project Enarx - RSA Conference 2020](https://www.youtube.com/watch?v=AQD5enwA6aM)
+* [Enarx - secured, attested execution on any cloud - DevConf.CZ 2020](https://www.youtube.com/watch?v=0MPCT2ocFIo)
+* [Lightweight VMs for serverless and containers - DevConf.CZ 2020](https://www.youtube.com/watch?v=ZXSCIYbop0g)
+
 ### 2019
-- [Mike explaining Enarx in a nutshell](https://www.youtube.com/watch?v=OWpoPBfyVFU)
-- [Enarx - Attested, Secured Execution with AMD’s SEV](https://www.youtube.com/watch?v=0-ISmJNxGiY), with Nathaniel McCallum & AMD's David Kaplan
+
+* [What is Enarx? - Open Source Summit Europe 2019](https://www.youtube.com/watch?v=OWpoPBfyVFU)
+* [Enarx - Attested, Secured Execution with AMD’s SEV - Linux Security Summit 2019](https://www.youtube.com/watch?v=0-ISmJNxGiY)
 
 ## Podcasts
 - [The Dave and Gunnar Show - Trust Issues](https://dgshow.org/201)
