@@ -14,7 +14,7 @@ Enarx allows you to run applications on hosts (computers) you don't trust, using
 
 ## Running Applications
 
-Information about building and running applications is available at the [Enarx project](https://github.com/enarx/enarx)
+Information about building and running applications is available at the [Enarx GitHub repository](https://github.com/enarx/enarx)
 
 
 ## Chat
@@ -41,7 +41,7 @@ See the list of [people](https://github.com/orgs/enarx/people) who participate i
 ## License
 
 This project is licensed under the Apache 2.0 license - see the
-[LICENSE](LICENSE) file for details
+[LICENSE](https://github.com/enarx/enarxLICENSE) file for details
 
 ## Sponsors
 
