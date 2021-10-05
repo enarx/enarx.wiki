@@ -3,14 +3,65 @@
   <img width="460" height="300" alt="Stylised shield Enarx logo" src="https://github.com/enarx/enarx.github.io/blob/master/assets/images/enarx-black.svg">
 </p>
 
-## What is Enarx?
-Enarx is an application deployment system enabling applications to run within Trusted Execution Environments (TEEs) without rewriting for particular platforms or SDKs. It handles attestation and delivery into a run-time “Keep” based on WebAssembly, offering developers a wide range of language choices for implementation.  
-Enarx is CPU-architecture independent, enabling the same application code to be deployed across multiple targets, abstracting issues such as cross-compilation and differing attestation mechanisms between hardware vendors.  
-Work is currently underway on AMD SEV and Intel SGX, and we hope to support Intel TDX once we have more details and availability.
+# Enarx
 
-### Learning more
+## Introduction
+
+Enarx allows you to run applications on hosts (computers) you don't trust, using hardware-based Trusted Execution Environments (TEEs) such as Intel's SGX, AMD's SEV and Arm's (upcoming) Realms. Even if the computer you're running your application on is compromised, or its administrator is malicious, your application is safe within an Enarx "Keep". No-one can look in, and no-one can change it - both the application and its data are protected.
+
+With Enarx, you don't need write your application in a special programming 
+language or write it in a particular way with proprietary SDKs and APIs: we 
+provide support for the (W3C) industry standard WebAssembly, so you can
+easily create applications from many different existing languages (such
+as Java, C, C++, Go, Rust, C#...). Neither does your application need to
+know about _attestation_ (checking that it's really running in a safe
+environment): Enarx deals with all of that, and won't let your application
+run (it won't even load it) if the TEE offered is not cryptographically
+verified.
+
+You also don't need to worry about creating different versions of your 
+application for different hardware (Intel, AMD, Arm) - a single version works
+on systems running any of them.
+
+The most obvious use for Enarx is in the public cloud (because it allows you
+to deploy applications which would normally be too sensitive to trust to 
+Cloud Service Providers - CSPs), but you use it on private clouds, private
+data centres, Edge deployments - wherever you want.
+
+We aim to provide the difficult pieces between your application and the 
+hardware, giving you an audited, open source environment which is simple
+to use and probably as secure as it can be.
+
+## A more technical introduction
+
+Enarx is an application deployment system enabling applications to run within Trusted Execution Environments (TEEs) without rewriting for particular platforms or SDKs. It handles attestation and delivery into a run-time “Keep” based on WebAssembly, offering developers a wide range of language choices for implementation.
+
+Enarx is CPU-architecture independent, enabling the same application code to be deployed across multiple targets, abstracting issues such as cross-compilation and differing attestation mechanisms between hardware vendors. Work is currently underway on AMD SEV and Intel SGX, and we hope to support Intel TDX once we have more details and availability.
+
+We've known for a long time that we need encryption for data at rest and in
+transit: Enarx helps you do encryption for data as well as algorithms in use.
+
 * Read the longer [Introduction](https://github.com/enarx/enarx/wiki/Enarx-Introduction)
 * Browse the [FAQ](https://github.com/enarx/enarx/wiki/Enarx-FAQ)
+
+## Project aim
+The aim of the Enarx project is to create a way to allow easy deployment of
+applications using Trusted Execution Environments (TEEs) across multiple
+platforms, with strong security properties.
+
+
+Deployed workloads should be:
+* Confidentiality protected from the host and from other workloads
+* Integrity protected from the host and from other workloads
+* Cryptographically attested at every instance deployment
+* Platform-agnostic at deployment time
+  * able to run on multiple silicon architectures without recompilation
+  * able to run on any cloud, Edge or other environment which provides
+     appropriate hardware 
+* Language-agnostic at development time
+  * able to be written in multiple languages and compiled to a single package
+
+The mechanism itself should be capable of being FIPS-certified.
 
 ## Chat
 
