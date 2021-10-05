@@ -48,3 +48,5 @@
 #### Further resources
 - [Logo](https://github.com/enarx/enarx/wiki/Logo)
 
+#### Sponsors
+- [Sponsors](https://github.com/enarx/enarx/wiki/Sponsors)
