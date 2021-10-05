@@ -105,7 +105,7 @@ Note: we have some lab machines available. More information on how to access and
 ```
 Two Perl packages (which are openssl dependencies) also need to be installed thus:
 ```bash
-#dnr install perl-FindBin perl-File-Compare
+#dnf install perl-FindBin perl-File-Compare
 ```
 
 `musl` packages are now included in Fedora. However, they need to be enabled on RHEL like so:
