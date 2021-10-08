@@ -20,6 +20,6 @@ You should now find that a _.wasm_ file was created at:
 
 Finally, let's run this _.wasm_ file on Enarx. Navigate back to the Enarx directory and run the following command:
 
-`{path-to-enarx}/target/debug/enarx exec 3< {path-to-hello-world}/target/wasm32-wasi/debug/hello-world.wasm`
+`{path-to-enarx}/target/release/enarx exec 3< {path-to-hello-world}/target/wasm32-wasi/debug/hello-world.wasm`
 
 Congratulations, you are now running WebAssembly on Enarx!
