@@ -86,17 +86,15 @@ EMSGSIZE: provided buffer too small
 
 Because the method of attestation differs for every architecture, the internal syscall handling differs for each.
 
-## SEV - pre attestation - Shim
+## ~~SEV - pre attestation - Shim~~
+~~`buf` provided to the host is the shim physical address, where the host places encrypted bytes received from the tenant.
+This is not an address in the unencrypted `sallyport::Block`.~~
 
-`buf` provided to the host is the shim physical address, where the host places encrypted bytes received from the tenant.
-This is not an address in the unencrypted `sallyport::Block`.
+~~The shim validates the returned slice length and copies the `buf` from **encrypted** address space to the userspace `buf`.~~
 
-The shim validates the returned slice length and copies the `buf` from **encrypted** address space to the userspace `buf`.
-
-## SEV - pre attestation - Host
-
-The Loader gets a private key (encrypted with the attestation) from the tenant and places the encrypted bytes
-at the address given by the shim.
+## ~~SEV - pre attestation - Host~~
+~~The Loader gets a private key (encrypted with the attestation) from the tenant and places the encrypted bytes
+at the address given by the shim.~~
 
 ## SGX - post attestation - Shim
 
