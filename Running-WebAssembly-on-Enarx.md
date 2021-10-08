@@ -8,7 +8,7 @@ Navigate to this new directory and you'll find a Rust implementation of _"Hello 
 
 `cd hello-world`
 
-Let's compile this to WebAssembly:
+Next, let's compile this to WebAssembly:
 
 `rustup target add wasm32-wasi`
 
@@ -18,7 +18,7 @@ You should now find that a _.wasm_ file was created at:
 
 `{path-to-hello-world}/target/wasm32-wasi/debug/hello-world.wasm`
 
-Next, let's run this _.wasm_ file on Enarx. Navigate back to the Enarx directory and run the following command:
+Finally, let's run this _.wasm_ file on Enarx. Navigate back to the Enarx directory and run the following command:
 
 `{path-to-enarx}/target/debug/enarx exec 3< {path-to-hello-world}/target/wasm32-wasi/debug/hello-world.wasm`
 
