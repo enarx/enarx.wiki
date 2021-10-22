@@ -1,3 +1,16 @@
+## Reproducible Builds
+
+Users with `nix` package manager installed (see https://nixos.org) should be able to just do in the checked out repository:
+```sh
+$ nix-shell
+```
+(on legacy, stable `nix` installs)
+
+or:
+```sh
+$ nix develop
+```
+
 ## Setting up an SGX machine
 - Run a recent kernel with SGX support compiled in
 - Set the SGX device node permissions
