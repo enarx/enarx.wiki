@@ -1,6 +1,6 @@
 # Information on Enarx with SEV
 ### Hardware requirements
-A system with SEV.
+A system with SEV-SNP.
 
 ### Attestation overview
 * SEV is targetted at secure VMs.  You attest to a signature by AMD, which includes a hash of something they call firmware in this context.  This firmware is basically code injected into the VM. This firmware allows host to have some code within the TEE: that code will form an Enarx Keep.
