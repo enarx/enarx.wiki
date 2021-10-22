@@ -23,6 +23,13 @@ SUBSYSTEM=="misc", KERNEL=="sgx_enclave", MODE="0666"
 EOF
 ```
 
+<!-- 
+- aesmd maybe with podman? https://github.com/MADANA-IO/sgx-aesmd 
+```console
+# podman run --restart always -v /dev/sgx_enclave:/dev/sgx_enclave -v /dev/sgx_provision:/dev/sgx_provision --volume /var/run/aesmd:/var/run/aesmd --name aesmd ghcr.io/madana-io/sgx-aesmd:latest
+```
+-->
+
 ### Hardware requirements for SGX
 - Is there IPMI support on the NUC7CJYH?
   - There is a similar technology called Intel AMT ([ref1](http://blog.dustinkirkland.com/2013/12/why-i-returned-all-of-my-i3-intel-nucs.html), [ref2](https://www.intel.com/content/www/us/en/support/articles/000026592/technologies.html)) that is present on NUCs with `i5` Ivy Bridge processors. 
