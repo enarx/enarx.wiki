@@ -46,6 +46,15 @@ EOF
 # dnf install kernel{,-core,-modules}-5.14.0-0.rc2.28.sev.snp.part2.v5.fc34.x86_64
 ```
 
+- Update the machine to the latest BIOS and/or install the latest firmware:
+
+```console
+$ wget https://developer.amd.com/wp-content/resources/amd_sev_fam19h_model0xh_1.2A.2A.zip
+$ unzip amd_sev_fam19h_model0xh_1.2A.2A.zip
+$ sudo mv amd_sev_fam19h_model0xh_1.2A.2A.sbin /lib/firmware/amd/amd_sev_fam19h_model0xh.sbin
+$ sudo chown root:root /lib/firmware/amd/amd_sev_fam19h_model0xh.sbin
+```
+
 - Set SEV device node permissions
 
 ```console
