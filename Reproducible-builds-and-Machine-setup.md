@@ -11,6 +11,10 @@ or:
 $ nix develop
 ```
 
+### Known Issue for Enarx 0.1
+
+`nix-shell` opens file descriptors `3` and `4` and the enarx `cargo test` fails therefore. `nix develop` does not seem to have this problem.
+
 ## Setting up an SGX machine
 - Run a recent kernel with SGX support compiled in
 - Set the SGX device node permissions
