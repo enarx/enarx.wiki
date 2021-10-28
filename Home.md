@@ -1,7 +1,4 @@
-<!-- ![Stylised shield](https://github.com/enarx/enarx.github.io/blob/master/assets/images/enarx-black.svg) -->
-<p align="center">
-  <img width="460" height="300" alt="Stylised shield Enarx logo" src="https://github.com/enarx/enarx.github.io/blob/master/assets/images/enarx-black.svg">
-</p>
+> ⚠️ **Note:** a new version of this documentation is available at: https://enarx.dev/docs/Start/Introduction
 
 # Enarx
 
