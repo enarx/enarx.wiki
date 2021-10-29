@@ -1,3 +1,5 @@
+> ⚠️ **Note:** a new version of this documentation is available at: https://enarx.dev/docs/Technical/Intel-SGX-Measurement
+
 At each measurement, a SHA256 hash is taken of `SECS.MRENCLAVE:TMPUPDATEFIELD` and the enclave's `MRENCLAVE` update counter is increased. The tables below describe the contents of the `TMPUPDATEFIELD` for each of these instructions.
 
 ### ECREATE
