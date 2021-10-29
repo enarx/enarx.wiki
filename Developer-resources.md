@@ -1,3 +1,5 @@
+> ⚠️ **Note:** a new version of this documentation is available at: https://enarx.dev/docs/Contributing/Introduction
+
 On this page you will find information for developers interested in technical details about how Enarx works, how the project is developed and how to contribute to development.
 
 - [Contribution guide](https://github.com/enarx/enarx/wiki/How-to-contribute)
