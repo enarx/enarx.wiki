@@ -1,3 +1,5 @@
+> ⚠️ **Note:** a new version of this documentation is available at: https://enarx.dev/docs/Contributing/Lab
+
 # Enarx Lab: accessing and using TEE-enabled hardware
 
 Enarx requires specific hardware to run – and by extension to develop – namely a CPU with a supported Trusted Execution Environment.
