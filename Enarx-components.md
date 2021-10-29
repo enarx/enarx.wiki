@@ -1,3 +1,5 @@
+> ⚠️ **Note:** a new version of this documentation is available at: https://enarx.dev/docs/Technical/Components
+
 Enarx comprises the following components:
 * Attestation
 * Enarx API & core
