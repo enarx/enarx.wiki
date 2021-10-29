@@ -1,3 +1,5 @@
+> ⚠️ **Note:** a new version of this documentation is available at: https://enarx.dev/docs/Technical/Runtime
+
 Enarx runtime requires the following:
 * Call-out API
 * a JIT 
