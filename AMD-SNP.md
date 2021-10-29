@@ -1,3 +1,5 @@
+> ⚠️ **Note:** a new version of this documentation is available at:  https://enarx.dev/docs/Technical/AMD-SNP
+
 AMD SNP, or Secure Nested Pages, a newly announced extension of SEV.  
 It was announced on 1 November 2019 at Linux Security Summit Europe.
 
