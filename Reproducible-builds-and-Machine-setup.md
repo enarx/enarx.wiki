@@ -1,3 +1,5 @@
+> ⚠️ **Note:** a new version of this documentation is available at: https://enarx.dev/docs/Installation/Requirements
+
 ## Reproducible Builds
 
 Users with `nix` package manager installed (see https://nixos.org) should be able to just do in the checked out repository:
