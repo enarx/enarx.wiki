@@ -1,3 +1,5 @@
+> ⚠️ **Note:** a new version of this documentation is available at: https://enarx.dev/docs/Technical/Problem
+
 ![xkcd comic showing a hardware/software stack](https://imgs.xkcd.com/comics/stack.png)
 
 From https://xkcd.com/2166/
