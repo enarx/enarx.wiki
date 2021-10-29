@@ -91,7 +91,7 @@ You can read the text of the DCO on the [DCO's website](https://developercertifi
   
  
 ### Coding style
-We adhere to upstream Rust coding style guidelines. For more information about the Enarx coding style, please refer to our [documentation on this subject](https://github.com/enarx/enarx/wiki/Coding-style).
+We adhere to upstream Rust coding style guidelines. For more information about the Enarx coding style, please refer to our [documentation on this subject](https://github.com/enarx/enarx/wiki/Coding-Style-Conventions).
  
 ### Enarx Development Environment set up
 These instructions are still a bit minimal, we will make them more complete in the near future.
