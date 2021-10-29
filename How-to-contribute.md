@@ -1,3 +1,5 @@
+> ⚠️ **Note:** a new version of this documentation is available at: https://enarx.dev/docs/Contributing/Introduction
+
 # Contributing to the Enarx project
 The Enarx project welcomes contributions!
 
