@@ -1,3 +1,5 @@
+> ⚠️ **Note:** a new version of this documentation is available at: https://enarx.dev/docs/Technical/AMD-SEV
+
 # Information on Enarx with SEV
 ### Hardware requirements
 A system with SEV-SNP.
