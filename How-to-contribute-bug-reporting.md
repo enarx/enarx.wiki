@@ -1,3 +1,5 @@
+> ⚠️ **Note:** a new version of this documentation is available at: https://enarx.dev/docs/Contributing/Bugs
+
 # How to contribute: bug reporting
 The Enarx project welcomes contributions!
 
