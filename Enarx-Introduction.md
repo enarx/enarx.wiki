@@ -1,3 +1,5 @@
+> ⚠️ **Note:** a new version of this documentation is available at: https://enarx.dev/docs/Technical/Introduction
+
 # What is Enarx?
 
 We've known for a long time that we need encryption for data at rest and in transit: Enarx helps you do encryption for data in use.
