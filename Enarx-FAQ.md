@@ -1,4 +1,5 @@
-![Enarx logo - white on black, a shield with the lower right part as stylised circuit board](https://github.com/enarx/enarx.github.io/blob/master/assets/images/enarx-black.svg)
+> ⚠️ **Note:** a new version of this documentation is available at: https://enarx.dev/docs/Technical/FAQ
+
 ### What's the point of Enarx?
 Enarx aims to make it simple to deploy workloads to a variety of different TEEs in the cloud, on your premises or elsewhere, and to allow you to have confidence that your application workload is as secure as possible.
 
