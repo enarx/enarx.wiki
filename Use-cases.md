@@ -1,3 +1,5 @@
+> ⚠️ **Note:** a new version of this documentation is available at: https://enarx.dev/docs/Technical/Cases
+
 # Initial use cases
 
 These are the initial use cases for Enarx. We expect that more will come up, and work is in progress to help specific industries and groups understand the benefit of Enarx and Confidential Computing.
