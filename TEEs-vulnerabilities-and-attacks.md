@@ -1,3 +1,5 @@
+> ⚠️ **Note:** a new version of this documentation is available at: https://enarx.dev/docs/Technical/Vulnerabilities-Attacks
+
 # Trusted Execution Environments (TEEs): vulnerabilities and attacks
 
 This page will attempt to list the know vulnerabilities of the various TEEs of interest to the Enarx project, as well as their status ("fixed in version X") and workarounds, if any.
