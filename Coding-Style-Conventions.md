@@ -1,3 +1,5 @@
+> ⚠️ **Note:** a new version of this documentation is available at:  https://enarx.dev/docs/Contributing/Coding-Style
+
 # Coding style for the Enarx project
 
 This document outlines important code style rules we want to enforce in this project.
