@@ -1,3 +1,5 @@
+> ⚠️ **Note:** a new version of this documentation is available at: https://enarx.dev/docs/Technical/Design
+
 # (Extended) Design Principles for the Enarx project
 
 The Enarx project adheres and champions the following Design Principles:
