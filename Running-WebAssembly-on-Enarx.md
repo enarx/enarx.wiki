@@ -1,3 +1,5 @@
+> ⚠️ **Note:** a new version of this documentation is available at: https://enarx.dev/docs/Installation/Wasm
+
 Enarx provides a [WebAssembly](https://webassembly.org/) runtime, based on wasmtime, offering developers a wide range of language choices for implementation, including Rust, C, C++, C#, Go, Java, Python and Haskell.
 
 Let's use Rust for our first example. The following command creates a _"Hello World"_ boilerplate:
