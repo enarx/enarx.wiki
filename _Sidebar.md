@@ -38,7 +38,7 @@
   - [documentation](https://github.com/enarx/enarx/wiki/How-to-contribute-documentation)
   - [RFCs](https://github.com/enarx/enarx/wiki/How-to-contribute-RFC)
 - [Developer resources](https://github.com/enarx/enarx/wiki/Developer-Resources)
-- [Coding style](https://github.com/enarx/enarx/wiki/Coding-Style)
+- [Coding style](https://github.com/enarx/enarx/wiki/Coding-Style-Conventions)
 - [Reproducible builds and Machine setup](https://github.com/enarx/enarx/wiki/Reproducible-builds-and-Machine-setup)
 
 #### In the Press, Library & Further Reading
