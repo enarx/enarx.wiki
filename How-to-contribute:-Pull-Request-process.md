@@ -1,3 +1,5 @@
+> ⚠️ **Note:** a new version of this documentation is available at: https://enarx.dev/docs/Contributing/PRs
+
 You've followed our [coding style guidelines](https://github.com/enarx/enarx/wiki/Coding-style) and steps on [how to contribute code](https://github.com/enarx/enarx/wiki/How-to-contribute-code#working-on-the-code), and now you're ready to submit a PR to Enarx. Here's a quick guide on how to do it.
 
 This guide assumes that you have [forked our repo](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) and are working on a local feature branch of your fork. It also assumes that you have set our repo as a remote named "upstream" on your fork as described [here](https://github.com/enarx/enarx/wiki/How-to-contribute-code#on-your-local-machine).
