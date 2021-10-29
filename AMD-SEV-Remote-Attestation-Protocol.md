@@ -1,3 +1,5 @@
+> ⚠️ **Note:** a new version of this documentation is available at: https://enarx.dev/docs/Technical/AMD-SEV-Attestation
+
 Status: **demonstrated** as of commit [16717a1](
 https://github.com/enarx/enarx-keepldr/commit/16717a17d8b5f83897dd52e45654c240bcfc451b).
 
