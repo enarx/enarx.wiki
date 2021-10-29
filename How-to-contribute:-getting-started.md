@@ -1,3 +1,5 @@
+> ⚠️ **Note:** a new version of this documentation is available at: https://enarx.dev/docs/Contributing/Resources
+
 # Get started
 
 Here are a few resources to help you get started with contributing to Enarx (and to free and open source projects in general).
