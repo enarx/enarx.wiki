@@ -1,7 +1,1 @@
 > ⚠️ **Note:** a new version of this documentation is available at: https://enarx.dev/docs/Technical/Process-Flow
-
-This is a high-level view of the Enarx process flow.
-
-![Simplified Enarx process flow](https://github.com/enarx/enarx.github.io/blob/master/assets/images/simplified-enarx-flow.png)
-
-For more information about the components mentioned, please refer back to [Enarx components page](https://github.com/enarx/enarx/wiki/Enarx-components).
