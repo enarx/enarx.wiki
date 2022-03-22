@@ -34,7 +34,7 @@ On success, this call returns the number of bytes placed in buf.
 ### Inputs
 
 1. `rdi` - input data buffer (const)
-2. `rsi` - input data buffer length
+2. `rsi` - input data buffer length, must be 64
 3. `rdx` - output data buffer
 4. `r10` - output data buffer length
 
